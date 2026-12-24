@@ -157,7 +157,7 @@
         {
             "level": 1,
             "max": 3,
-            "name": "Dragon Attack"
+            "name": "Fire Attack"
         },
         {
             "level": 1,
@@ -180,13 +180,13 @@
             "name": "Shock Absorber"
         }
     ],
-    "updated": 1798091226,
+    "updated": 1798091621,
     "weapons": [
         {
             "decorations": [
                 "Critical Jewel III [3]",
                 "Expert Jewel III [3]",
-                "Guardian/Dragon Jwl [3]"
+                "Guardian/Blaze Jwl [3]"
             ],
             "name": "Kyrie Verd",
             "slot": "Main weapon",
@@ -196,7 +196,7 @@
             "decorations": [
                 "Critical Jewel III [3]",
                 "Expert Jewel III [3]",
-                "Paralyzer Jwl III [3]"
+                "Guardian/Stream Jwl [3]"
             ],
             "name": "Kyrie Verd",
             "slot": "Side weapon",

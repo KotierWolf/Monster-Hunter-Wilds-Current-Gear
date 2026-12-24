@@ -78,6 +78,7 @@
         ],
         "slot": "Charm"
     },
+    "loadout": "4.1_Rompopolo2",
     "mantle": "Corrupted Mantle",
     "meal": {
         "attack": 5,
@@ -111,12 +112,7 @@
         {
             "level": 4,
             "max": 5,
-            "name": "Critical Boost"
-        },
-        {
-            "level": 3,
-            "max": 5,
-            "name": "Critical Eye"
+            "name": "Attack Boost"
         },
         {
             "level": 3,
@@ -125,13 +121,13 @@
         },
         {
             "level": 3,
-            "max": 3,
-            "name": "Maximum Might"
+            "max": 5,
+            "name": "Handicraft"
         },
         {
             "level": 3,
             "max": 3,
-            "name": "Offensive Guard"
+            "name": "Maximum Might"
         },
         {
             "level": 3,
@@ -144,6 +140,11 @@
             "name": "Bind Resistance"
         },
         {
+            "level": 2,
+            "max": 2,
+            "name": "Horn Maestro"
+        },
+        {
             "level": 1,
             "max": 3,
             "name": "Antivirus"
@@ -152,6 +153,11 @@
             "level": 1,
             "max": 5,
             "name": "Burst"
+        },
+        {
+            "level": 1,
+            "max": 5,
+            "name": "Critical Boost"
         },
         {
             "level": 1,
@@ -172,25 +178,10 @@
             "level": 1,
             "max": 1,
             "name": "Shock Absorber"
-        },
-        {
-            "level": 1,
-            "max": 3,
-            "name": "Water Attack"
         }
     ],
-    "updated": 1798145101,
+    "updated": 1798145262,
     "weapons": [
-        {
-            "decorations": [
-                "Critical Jewel III [3]",
-                "Expert Jewel III [3]",
-                "Guardian/Stream Jwl [3]"
-            ],
-            "name": "Kyrie Verd",
-            "slot": "Main weapon",
-            "type": "Sword & Shield"
-        },
         {
             "decorations": [
                 "Sonorous/Attack Jwl [3]",
@@ -198,8 +189,18 @@
                 "Handicraft Jwl III [3]"
             ],
             "name": "Onyx Choros",
-            "slot": "Side weapon",
+            "slot": "Main weapon",
             "type": "Hunting Horn"
+        },
+        {
+            "decorations": [
+                "Critical Jewel III [3]",
+                "Expert Jewel III [3]",
+                "Guardian/Stream Jwl [3]"
+            ],
+            "name": "Kyrie Verd",
+            "slot": "Side weapon",
+            "type": "Sword & Shield"
         }
     ]
 }

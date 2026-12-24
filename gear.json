@@ -42,6 +42,23 @@
             "slot": "Legs"
         }
     ],
+    "bonuses": [
+        {
+            "effect": "Black Eclipse I",
+            "kind": "Set bonus",
+            "name": "Gore Magala's Tyranny"
+        },
+        {
+            "effect": "Binding Counter I",
+            "kind": "Set bonus",
+            "name": "Jin Dahaad's Revolt"
+        },
+        {
+            "effect": "Guts (Tenacity)",
+            "kind": "Group skill",
+            "name": "Lord's Soul"
+        }
+    ],
     "charm": {
         "decorations": [
             "Critical Jewel [1]",
@@ -62,7 +79,107 @@
         "slot": "Charm"
     },
     "mantle": "Corrupted Mantle",
-    "updated": 1798090148,
+    "meal": {
+        "attack": 5,
+        "defense": 10,
+        "health": 50,
+        "skills": [
+            "Lucky Meal",
+            "Insurance Meal",
+            "Defender Meal (Hi)",
+            "Iron Carver Meal",
+            "Bulldozer Meal"
+        ],
+        "stamina": 150
+    },
+    "skills": [
+        {
+            "level": 5,
+            "max": 5,
+            "name": "Agitator"
+        },
+        {
+            "level": 5,
+            "max": 5,
+            "name": "Weakness Exploit"
+        },
+        {
+            "level": 5,
+            "max": 5,
+            "name": "Wide-Range"
+        },
+        {
+            "level": 4,
+            "max": 5,
+            "name": "Critical Boost"
+        },
+        {
+            "level": 3,
+            "max": 5,
+            "name": "Critical Eye"
+        },
+        {
+            "level": 3,
+            "max": 3,
+            "name": "Free Meal"
+        },
+        {
+            "level": 3,
+            "max": 3,
+            "name": "Maximum Might"
+        },
+        {
+            "level": 3,
+            "max": 3,
+            "name": "Offensive Guard"
+        },
+        {
+            "level": 3,
+            "max": 3,
+            "name": "Speed Eating"
+        },
+        {
+            "level": 2,
+            "max": 3,
+            "name": "Bind Resistance"
+        },
+        {
+            "level": 1,
+            "max": 3,
+            "name": "Antivirus"
+        },
+        {
+            "level": 1,
+            "max": 5,
+            "name": "Burst"
+        },
+        {
+            "level": 1,
+            "max": 3,
+            "name": "Dragon Attack"
+        },
+        {
+            "level": 1,
+            "max": 3,
+            "name": "Flinch Free"
+        },
+        {
+            "level": 1,
+            "max": 1,
+            "name": "Master's Touch"
+        },
+        {
+            "level": 1,
+            "max": 3,
+            "name": "Recovery Up"
+        },
+        {
+            "level": 1,
+            "max": 1,
+            "name": "Shock Absorber"
+        }
+    ],
+    "updated": 1798090518,
     "weapons": [
         {
             "decorations": [

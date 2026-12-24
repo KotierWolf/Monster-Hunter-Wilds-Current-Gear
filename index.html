@@ -17,6 +17,9 @@
   .slot, .decos { color: var(--muted); }
   .name { font-size: 21px; font-weight: 600; }
   .weapon .name { font-size: 27px; color: var(--accent); }
+  .skills { display: grid; grid-template-columns: repeat(auto-fill, minmax(230px, 1fr)); gap: 0 32px; margin-top: 10px; }
+  .skills li { display: flex; justify-content: space-between; gap: 12px; padding: 7px 0; border-top: 1px solid var(--line); }
+  .skills span + span { color: var(--muted); white-space: nowrap; font-variant-numeric: tabular-nums; }
   ul { list-style: none; margin: 4px 0 0; padding: 0; }
   @media (max-width: 520px) { .item { grid-template-columns: 1fr; } h1 { font-size: 32px; } }
 </style>
@@ -57,6 +60,20 @@
     section("Armor", (g.armor || []).map(a => item(a)));
     if (g.charm) section("Charm", [item(g.charm)]);
     section("Mantle", [item({ slot: "Mantle", name: g.mantle })]);
+    if (g.skills) {
+      const ul = make("ul", "skills");
+      for (const s of g.skills) {
+        const li = make("li");
+        li.append(make("span", "", s.name), make("span", "", `Lv ${s.level} of ${s.max}`));
+        ul.append(li);
+      }
+      section("Active skills", [ul]);
+    }
+    if (g.bonuses) section("Set and group skills", g.bonuses.map(b => item({ slot: b.kind, name: b.name, type: b.effect })));
+    if (g.meal) {
+      const m = g.meal, stats = [["Health", m.health], ["Stamina", m.stamina], ["Attack", m.attack], ["Defense", m.defense]];
+      section("Meal", [item({ slot: "Active meal", name: stats.filter(s => s[1] > 0).map(s => `${s[0]} +${s[1]}`).join(", ") || "Meal effects", decorations: m.skills })]);
+    } else section("Meal", [make("p", "decos", "No meal active.")]);
   }
   // On owner.github.io/repo/ the gear lives in gear.json on that repository's "gear" branch.
   // The API is freshest but allows 60 requests an hour per viewer; the raw file can lag a few minutes.

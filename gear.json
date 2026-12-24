@@ -116,8 +116,8 @@
         },
         {
             "level": 3,
-            "max": 5,
-            "name": "Critical Eye"
+            "max": 3,
+            "name": "Guard Up"
         },
         {
             "level": 3,
@@ -127,7 +127,7 @@
         {
             "level": 3,
             "max": 3,
-            "name": "Offensive Guard"
+            "name": "Mind's Eye"
         },
         {
             "level": 3,
@@ -156,11 +156,6 @@
         },
         {
             "level": 1,
-            "max": 3,
-            "name": "Fire Attack"
-        },
-        {
-            "level": 1,
             "max": 5,
             "name": "Flayer"
         },
@@ -178,15 +173,20 @@
             "level": 1,
             "max": 1,
             "name": "Shock Absorber"
+        },
+        {
+            "level": 1,
+            "max": 3,
+            "name": "Thunder Attack"
         }
     ],
-    "updated": 1798091621,
+    "updated": 1798091702,
     "weapons": [
         {
             "decorations": [
                 "Critical Jewel III [3]",
-                "Expert Jewel III [3]",
-                "Guardian/Blaze Jwl [3]"
+                "Shield/Bolt Jewel [3]",
+                "Mind's Eye Jwl III [3]"
             ],
             "name": "Kyrie Verd",
             "slot": "Main weapon",
@@ -194,9 +194,9 @@
         },
         {
             "decorations": [
-                "Critical Jewel III [3]",
                 "Expert Jewel III [3]",
-                "Guardian/Stream Jwl [3]"
+                "Critical Jewel III [3]",
+                "Guardian/Blaze Jwl [3]"
             ],
             "name": "Kyrie Verd",
             "slot": "Side weapon",

@@ -183,18 +183,18 @@
       section("Meal", [item({ slot: "Active meal", name: stats.filter(s => s[1] > 0).map(s => `${s[0]} +${s[1]}`).join(", ") || "Meal effects", decorations: m.skills })]);
     } else section("Meal", [make("p", "empty", "No meal active.")]);
   }
-  // Open pages check for new gear every 2 seconds, also in the background, because browsers count a
+  // Open pages check for new gear every 5 seconds, also in the background, because browsers count a
   // window covered by a game as hidden. GitHub's API allows only 60 requests an hour per viewer, so it
-  // is asked every 90 seconds. The other checks read one of the uploader's 240 copies, a different one
+  // is asked every 90 seconds. The other checks read one of the uploader's 120 copies, a different one
   // each time because GitHub caches every file for 5 minutes.
-  const CHECK_EVERY = 2_000, API_EVERY = 90_000, SLOW_DOWN = 60_000, COPIES = 240;
+  const CHECK_EVERY = 5_000, API_EVERY = 90_000, SLOW_DOWN = 60_000, COPIES = 120;
   function gearUrls(host, path, useApi, now) {
     if (!host.endsWith(".github.io")) return ["gear.json"];
     const owner = host.split(".")[0], repo = path.split("/")[1];
     const api = `https://api.github.com/repos/${owner}/${repo}/contents/gear.json?ref=gear`;
     const raw = `https://raw.githubusercontent.com/${owner}/${repo}/gear/`;
     const copy = `${raw}copies/${Math.floor(now / CHECK_EVERY) % COPIES}.json`;
-    return useApi ? [api, copy, raw + "gear.json"] : [copy, copy]; // one quick retry: GitHub's servers are briefly full at times
+    return useApi ? [api, copy, raw + "gear.json"] : [copy];
   }
   function showChecked() {
     document.getElementById("checked").textContent = "Updates by itself. Last checked " +
@@ -221,7 +221,7 @@
           break;
         }
         missing = reply.status === 404;
-        if (reply.status === 429) { nextCheck = now + SLOW_DOWN; break; } // GitHub asked for fewer checks
+        if (reply.status === 429) nextCheck = now + SLOW_DOWN; // GitHub asked for fewer checks
       } catch { missing = false; }
     }
     busy = false;

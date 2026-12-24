@@ -81,7 +81,7 @@
             "Lucky Meal",
             "Insurance Meal",
             "Defender Meal (Hi)",
-            "Escape Artist Meal",
+            "Break-time Meal",
             "Fortune Hunter Meal"
         ],
         "stamina": 150
@@ -163,7 +163,7 @@
             "name": "Water Attack"
         }
     ],
-    "updated": 1798144721,
+    "updated": 1798144778,
     "weapons": [
         {
             "decorations": [

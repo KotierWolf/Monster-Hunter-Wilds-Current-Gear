@@ -2,36 +2,40 @@
     "armor": [
         {
             "decorations": [
-                "Mighty Jewel [2]",
-                "Satiated Jewel [1]"
+                "Satiated Jewel [1]",
+                "Gobbler Jewel [1]"
             ],
-            "name": "Arkvulcan Helm γ",
+            "name": "Gogmazios Helm α",
             "sets": [
-                "Arkveld's Hunger",
-                "Lord's Soul"
+                "Gogmapocalypse",
+                "Zoh Shia's Pulse"
             ],
             "skills": [
                 {
-                    "level": 3,
-                    "name": "Weakness Exploit"
+                    "level": 2,
+                    "name": "Peak Performance"
+                },
+                {
+                    "level": 2,
+                    "name": "Elemental Absorption"
                 }
             ],
             "slot": "Head"
         },
         {
             "decorations": [
-                "Mighty Jewel [2]",
-                "Mighty Jewel [2]"
+                "Satiated Jewel [1]",
+                "Gobbler Jewel [1]"
             ],
-            "name": "Dahaad Shardmail γ",
+            "name": "Gore Mail β",
             "sets": [
-                "Jin Dahaad's Revolt",
-                "Lord's Soul"
+                "Gore Magala's Tyranny",
+                "Scale Layering"
             ],
             "skills": [
                 {
                     "level": 2,
-                    "name": "Agitator"
+                    "name": "Evade Window"
                 }
             ],
             "slot": "Chest"
@@ -39,62 +43,65 @@
         {
             "decorations": [
                 "Satiated Jewel [1]",
-                "Satiated Jewel [1]",
                 "Gobbler Jewel [1]"
             ],
-            "name": "G. Arkveld Vambraces β",
+            "name": "Gogmazios Vambraces α",
             "sets": [
-                "Guardian Arkveld's Vitality",
-                "Guardian's Protection"
+                "Gogmapocalypse",
+                "Fulgur Anjanath's Will"
             ],
             "skills": [
                 {
                     "level": 2,
-                    "name": "Weakness Exploit"
+                    "name": "Maximum Might"
+                },
+                {
+                    "level": 1,
+                    "name": "Agitator"
                 }
             ],
             "slot": "Arms"
         },
         {
             "decorations": [
-                "Gobbler Jewel [1]"
+                "Sane Jewel [1]",
+                "Sane Jewel [1]"
             ],
-            "name": "Dahaad Shardcoil γ",
+            "name": "Gogmazios Coil α",
             "sets": [
-                "Jin Dahaad's Revolt",
-                "Lord's Soul"
+                "Gogmapocalypse",
+                "Ebony Odogaron's Power"
             ],
             "skills": [
                 {
-                    "level": 3,
-                    "name": "Agitator"
+                    "level": 2,
+                    "name": "Burst"
                 },
                 {
-                    "level": 2,
-                    "name": "Bind Resistance"
+                    "level": 1,
+                    "name": "Peak Performance"
                 }
             ],
             "slot": "Waist"
         },
         {
             "decorations": [
-                "Chain Jewel [3]",
-                "Gobbler Jewel [1]",
-                "Medicine Jewel [1]"
+                "Mighty Jewel [2]",
+                "Gobbler Jewel [1]"
             ],
-            "name": "Gore Greaves β",
+            "name": "Gogmazios Greaves α",
             "sets": [
-                "Gore Magala's Tyranny",
-                "Scale Layering"
+                "Gogmapocalypse",
+                "Doshaguma's Might"
             ],
             "skills": [
                 {
-                    "level": 1,
-                    "name": "Antivirus"
+                    "level": 2,
+                    "name": "Peak Performance"
                 },
                 {
                     "level": 1,
-                    "name": "Flinch Free"
+                    "name": "Agitator"
                 }
             ],
             "slot": "Legs"
@@ -102,36 +109,35 @@
     ],
     "bonuses": [
         {
-            "effect": "Binding Counter I",
+            "effect": "Mutual Hostility II",
             "kind": "Set bonus",
-            "name": "Jin Dahaad's Revolt"
+            "name": "Gogmapocalypse"
         },
         {
-            "effect": "Guts (Tenacity)",
-            "kind": "Group skill",
-            "name": "Lord's Soul"
+            "effect": "Black Eclipse I",
+            "kind": "Set bonus",
+            "name": "Gore Magala's Tyranny"
         }
     ],
     "charm": {
         "decorations": [
             "Critical Jewel [1]",
-            "Shockproof Jewel [1]",
-            "Friendship Jewel [1]"
+            "Satiated Jewel [1]",
+            "Satiated Jewel [1]"
         ],
         "name": "Golden Age Charm",
         "skills": [
             {
-                "level": 1,
-                "name": "Master's Touch"
+                "level": 3,
+                "name": "Razor Sharp"
             },
             {
-                "level": 4,
-                "name": "Wide-Range"
+                "level": 3,
+                "name": "Item Prolonger"
             }
         ],
         "slot": "Charm"
     },
-    "loadout": "4.1_Zin Dahaad",
     "mantle": "Corrupted Mantle",
     "meal": {
         "attack": 5,
@@ -150,22 +156,17 @@
         {
             "level": 5,
             "max": 5,
-            "name": "Agitator"
+            "name": "Peak Performance"
         },
         {
-            "level": 5,
+            "level": 4,
             "max": 5,
-            "name": "Attack Boost"
+            "name": "Critical Boost"
         },
         {
-            "level": 5,
+            "level": 3,
             "max": 5,
-            "name": "Weakness Exploit"
-        },
-        {
-            "level": 5,
-            "max": 5,
-            "name": "Wide-Range"
+            "name": "Critical Eye"
         },
         {
             "level": 3,
@@ -175,7 +176,22 @@
         {
             "level": 3,
             "max": 3,
+            "name": "Item Prolonger"
+        },
+        {
+            "level": 3,
+            "max": 3,
             "name": "Maximum Might"
+        },
+        {
+            "level": 3,
+            "max": 3,
+            "name": "Offensive Guard"
+        },
+        {
+            "level": 3,
+            "max": 3,
+            "name": "Razor Sharp"
         },
         {
             "level": 3,
@@ -183,93 +199,72 @@
             "name": "Speed Eating"
         },
         {
-            "level": 3,
-            "max": 3,
-            "name": "Stamina Thief"
-        },
-        {
-            "level": 2,
-            "max": 3,
-            "name": "Bind Resistance"
-        },
-        {
             "level": 2,
             "max": 5,
-            "name": "Critical Boost"
+            "name": "Agitator"
         },
         {
-            "level": 1,
+            "level": 2,
             "max": 3,
             "name": "Antivirus"
         },
         {
-            "level": 1,
+            "level": 2,
             "max": 5,
             "name": "Burst"
         },
         {
-            "level": 1,
+            "level": 2,
             "max": 3,
-            "name": "Flinch Free"
+            "name": "Elemental Absorption"
         },
         {
-            "level": 1,
-            "max": 2,
-            "name": "Horn Maestro"
-        },
-        {
-            "level": 1,
-            "max": 1,
-            "name": "Master's Touch"
+            "level": 2,
+            "max": 5,
+            "name": "Evade Window"
         },
         {
             "level": 1,
             "max": 3,
-            "name": "Recovery Up"
-        },
-        {
-            "level": 1,
-            "max": 1,
-            "name": "Shock Absorber"
+            "name": "Water Attack"
         }
     ],
-    "updated": 1798153430,
+    "updated": 1798153436,
     "weapons": [
         {
             "decorations": [
-                "Attack Jewel III [3]",
-                "Attack Jewel II [2]",
-                "Critical Jewel [1]"
+                "Critical Jewel III [3]",
+                "Expert Jewel III [3]",
+                "Guardian/Stream Jwl [3]"
             ],
-            "element": "Thunder",
-            "melodies": [
-                "Self-Improvement",
-                "Attack Up (S)",
-                "Fire Res (L)",
-                "Sonic Waves",
-                "Offset Melody"
+            "element": "Water",
+            "name": "Kyrie Verd",
+            "production": [
+                "Attack Infusion",
+                "Attack Infusion",
+                "Attack Infusion"
             ],
-            "name": "Perun Clairhorn",
-            "skills": [
-                {
-                    "level": 3,
-                    "name": "Stamina Thief"
-                },
-                {
-                    "level": 1,
-                    "name": "Horn Maestro"
-                }
+            "reinforcement": [
+                "Attack Boost EX",
+                "Attack Boost EX",
+                "Attack Boost III",
+                "Attack Boost III",
+                "Sharpness/Ammo Boost EX"
+            ],
+            "sets": [
+                "Lord's Soul",
+                "Gore Magala's Tyranny"
             ],
             "slot": "Main weapon",
-            "type": "Hunting Horn"
+            "type": "Sword & Shield"
         },
         {
             "decorations": [
                 "Critical Jewel III [3]",
                 "Expert Jewel III [3]",
-                "Guardian/Blaze Jwl [3]"
+                "Guardian/Dragon Jwl [3]"
             ],
-            "element": "Fire",
+            "element": "Dragon",
             "name": "Kyrie Verd",
             "production": [
                 "Attack Infusion",

@@ -84,7 +84,7 @@
         ],
         "slot": "Charm"
     },
-    "loadout": "_Omega",
+    "loadout": "_Omega2",
     "mantle": "Corrupted Mantle",
     "meal": {
         "attack": 5,
@@ -181,7 +181,7 @@
             "name": "Thunder Attack"
         }
     ],
-    "updated": 1798139502,
+    "updated": 1798139508,
     "weapons": [
         {
             "decorations": [
@@ -195,9 +195,9 @@
         },
         {
             "decorations": [
-                "Expert Jewel III [3]",
                 "Critical Jewel III [3]",
-                "Guardian/Blaze Jwl [3]"
+                "Expert Jewel III [3]",
+                "Paralyzer Jwl III [3]"
             ],
             "name": "Kyrie Verd",
             "slot": "Side weapon",

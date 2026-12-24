@@ -42,6 +42,7 @@
   .traits { display: grid; grid-template-columns: auto 1fr; gap: 8px 14px; margin: 10px 0 4px; }
   .traits dt { color: var(--muted); font-size: 15px; padding-top: 3px; }
   .traits dd { display: flex; flex-wrap: wrap; gap: 7px 8px; margin: 0; }
+  .tag.melody { border-color: #c3b1f5; color: #d3c5fa; }
   .tag.bonus { border-color: var(--ember); color: var(--ember); }
   .chips { display: flex; flex-wrap: wrap; gap: 10px 9px; margin: 11px 0 4px; }
   .chip {
@@ -126,6 +127,7 @@
     for (const [label, tags] of [
       ["Production bonuses", bonusTags(g.production)],
       ["Reinforcement bonuses", bonusTags(g.reinforcement)],
+      ["Melody effects", (g.melodies || []).map(name => make("span", "tag melody", name))],
       ["Active skills", skillTags(g)],
     ]) {
       if (!tags.length) continue;

@@ -233,7 +233,7 @@
             "name": "Shock Absorber"
         }
     ],
-    "updated": 1798146368,
+    "updated": 1798146723,
     "weapons": [
         {
             "decorations": [
@@ -242,6 +242,13 @@
                 "Critical Jewel [1]"
             ],
             "element": "Thunder",
+            "melodies": [
+                "Self-Improvement",
+                "Attack Up (S)",
+                "Fire Res (L)",
+                "Sonic Waves",
+                "Offset Melody"
+            ],
             "name": "Perun Clairhorn",
             "skills": [
                 {

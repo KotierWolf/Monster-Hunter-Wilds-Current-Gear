@@ -83,8 +83,8 @@
             "Lucky Meal",
             "Insurance Meal",
             "Defender Meal (Hi)",
-            "Rider Meal",
-            "Bulldozer Meal"
+            "Escape Artist Meal",
+            "Fortune Hunter Meal"
         ],
         "stamina": 150
     },
@@ -175,7 +175,7 @@
             "name": "Shock Absorber"
         }
     ],
-    "updated": 1798143748,
+    "updated": 1798143915,
     "weapons": [
         {
             "decorations": [

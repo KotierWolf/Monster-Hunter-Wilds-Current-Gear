@@ -42,14 +42,24 @@
     ],
     "bonuses": [
         {
-            "effect": "Binding Counter I",
+            "effect": "Hasten Recovery I",
             "kind": "Set bonus",
-            "name": "Jin Dahaad's Revolt"
+            "name": "Arkveld's Hunger"
+        },
+        {
+            "effect": "Black Eclipse I",
+            "kind": "Set bonus",
+            "name": "Gore Magala's Tyranny"
         },
         {
             "effect": "Guts (Tenacity)",
             "kind": "Group skill",
             "name": "Lord's Soul"
+        },
+        {
+            "effect": "Super Recovery I",
+            "kind": "Set bonus",
+            "name": "Zoh Shia's Pulse"
         }
     ],
     "charm": {
@@ -89,16 +99,6 @@
         {
             "level": 5,
             "max": 5,
-            "name": "Agitator"
-        },
-        {
-            "level": 5,
-            "max": 5,
-            "name": "Attack Boost"
-        },
-        {
-            "level": 5,
-            "max": 5,
             "name": "Weakness Exploit"
         },
         {
@@ -107,9 +107,24 @@
             "name": "Wide-Range"
         },
         {
+            "level": 4,
+            "max": 5,
+            "name": "Agitator"
+        },
+        {
+            "level": 4,
+            "max": 5,
+            "name": "Critical Boost"
+        },
+        {
             "level": 3,
             "max": 3,
-            "name": "Free Meal"
+            "name": "Antivirus"
+        },
+        {
+            "level": 3,
+            "max": 5,
+            "name": "Critical Eye"
         },
         {
             "level": 3,
@@ -119,27 +134,12 @@
         {
             "level": 3,
             "max": 3,
-            "name": "Speed Eating"
-        },
-        {
-            "level": 3,
-            "max": 3,
-            "name": "Stamina Thief"
-        },
-        {
-            "level": 2,
-            "max": 3,
-            "name": "Bind Resistance"
+            "name": "Offensive Guard"
         },
         {
             "level": 2,
             "max": 5,
-            "name": "Critical Boost"
-        },
-        {
-            "level": 1,
-            "max": 3,
-            "name": "Antivirus"
+            "name": "Flayer"
         },
         {
             "level": 1,
@@ -149,17 +149,22 @@
         {
             "level": 1,
             "max": 3,
-            "name": "Flinch Free"
+            "name": "Coalescence"
         },
         {
             "level": 1,
-            "max": 2,
-            "name": "Horn Maestro"
+            "max": 3,
+            "name": "Flinch Free"
         },
         {
             "level": 1,
             "max": 1,
             "name": "Master's Touch"
+        },
+        {
+            "level": 1,
+            "max": 3,
+            "name": "Recovery Speed"
         },
         {
             "level": 1,
@@ -170,9 +175,14 @@
             "level": 1,
             "max": 1,
             "name": "Shock Absorber"
+        },
+        {
+            "level": 1,
+            "max": 3,
+            "name": "Water Attack"
         }
     ],
-    "updated": 1798091921,
+    "updated": 1798091923,
     "weapons": [
         {
             "decorations": [

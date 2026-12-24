@@ -2,76 +2,83 @@
     "armor": [
         {
             "decorations": [
-                "Satiated Jewel [1]",
-                "Gobbler Jewel [1]"
+                "Mighty Jewel [2]",
+                "Satiated Jewel [1]"
             ],
-            "name": "Gogmazios Helm α",
+            "name": "Arkvulcan Helm γ",
             "slot": "Head"
         },
         {
             "decorations": [
-                "Satiated Jewel [1]",
-                "Gobbler Jewel [1]"
+                "Mighty Jewel [2]",
+                "Mighty Jewel [2]"
             ],
-            "name": "Gore Mail β",
+            "name": "Dahaad Shardmail γ",
             "slot": "Chest"
         },
         {
             "decorations": [
                 "Satiated Jewel [1]",
+                "Satiated Jewel [1]",
                 "Gobbler Jewel [1]"
             ],
-            "name": "Gogmazios Vambraces α",
+            "name": "G. Arkveld Vambraces β",
             "slot": "Arms"
         },
         {
             "decorations": [
-                "Sane Jewel [1]",
-                "Sane Jewel [1]"
+                "Gobbler Jewel [1]"
             ],
-            "name": "Gogmazios Coil α",
+            "name": "Dahaad Shardcoil γ",
             "slot": "Waist"
         },
         {
             "decorations": [
-                "Mighty Jewel [2]",
-                "Gobbler Jewel [1]"
+                "Chain Jewel [3]",
+                "Gobbler Jewel [1]",
+                "Medicine Jewel [1]"
             ],
-            "name": "Gogmazios Greaves α",
+            "name": "Gore Greaves β",
             "slot": "Legs"
         }
     ],
     "bonuses": [
         {
-            "effect": "Mutual Hostility II",
-            "kind": "Set bonus",
-            "name": "Gogmapocalypse"
-        },
-        {
             "effect": "Black Eclipse I",
             "kind": "Set bonus",
             "name": "Gore Magala's Tyranny"
+        },
+        {
+            "effect": "Binding Counter I",
+            "kind": "Set bonus",
+            "name": "Jin Dahaad's Revolt"
+        },
+        {
+            "effect": "Guts (Tenacity)",
+            "kind": "Group skill",
+            "name": "Lord's Soul"
         }
     ],
     "charm": {
         "decorations": [
             "Critical Jewel [1]",
-            "Satiated Jewel [1]",
-            "Satiated Jewel [1]"
+            "Shockproof Jewel [1]",
+            "Friendship Jewel [1]"
         ],
         "name": "Golden Age Charm",
         "skills": [
             {
-                "level": 3,
-                "name": "Razor Sharp"
+                "level": 1,
+                "name": "Master's Touch"
             },
             {
-                "level": 3,
-                "name": "Item Prolonger"
+                "level": 4,
+                "name": "Wide-Range"
             }
         ],
         "slot": "Charm"
     },
+    "loadout": "4.1_Rompopolo2",
     "mantle": "Corrupted Mantle",
     "meal": {
         "attack": 5,
@@ -90,17 +97,22 @@
         {
             "level": 5,
             "max": 5,
-            "name": "Peak Performance"
+            "name": "Agitator"
+        },
+        {
+            "level": 5,
+            "max": 5,
+            "name": "Weakness Exploit"
+        },
+        {
+            "level": 5,
+            "max": 5,
+            "name": "Wide-Range"
         },
         {
             "level": 4,
             "max": 5,
-            "name": "Critical Boost"
-        },
-        {
-            "level": 3,
-            "max": 5,
-            "name": "Critical Eye"
+            "name": "Attack Boost"
         },
         {
             "level": 3,
@@ -109,8 +121,8 @@
         },
         {
             "level": 3,
-            "max": 3,
-            "name": "Item Prolonger"
+            "max": 5,
+            "name": "Handicraft"
         },
         {
             "level": 3,
@@ -120,66 +132,71 @@
         {
             "level": 3,
             "max": 3,
-            "name": "Offensive Guard"
-        },
-        {
-            "level": 3,
-            "max": 3,
-            "name": "Razor Sharp"
-        },
-        {
-            "level": 3,
-            "max": 3,
             "name": "Speed Eating"
         },
         {
             "level": 2,
-            "max": 5,
-            "name": "Agitator"
-        },
-        {
-            "level": 2,
             "max": 3,
-            "name": "Antivirus"
+            "name": "Bind Resistance"
         },
         {
             "level": 2,
-            "max": 5,
-            "name": "Burst"
-        },
-        {
-            "level": 2,
-            "max": 3,
-            "name": "Elemental Absorption"
-        },
-        {
-            "level": 2,
-            "max": 5,
-            "name": "Evade Window"
+            "max": 2,
+            "name": "Horn Maestro"
         },
         {
             "level": 1,
             "max": 3,
-            "name": "Water Attack"
+            "name": "Antivirus"
+        },
+        {
+            "level": 1,
+            "max": 5,
+            "name": "Burst"
+        },
+        {
+            "level": 1,
+            "max": 5,
+            "name": "Critical Boost"
+        },
+        {
+            "level": 1,
+            "max": 3,
+            "name": "Flinch Free"
+        },
+        {
+            "level": 1,
+            "max": 1,
+            "name": "Master's Touch"
+        },
+        {
+            "level": 1,
+            "max": 3,
+            "name": "Recovery Up"
+        },
+        {
+            "level": 1,
+            "max": 1,
+            "name": "Shock Absorber"
         }
     ],
-    "updated": 1798144778,
+    "updated": 1798144802,
     "weapons": [
+        {
+            "decorations": [
+                "Sonorous/Attack Jwl [3]",
+                "Attack Jewel III [3]",
+                "Handicraft Jwl III [3]"
+            ],
+            "name": "Onyx Choros",
+            "slot": "Main weapon",
+            "type": "Hunting Horn"
+        },
         {
             "decorations": [
                 "Critical Jewel III [3]",
                 "Expert Jewel III [3]",
                 "Guardian/Stream Jwl [3]"
-            ],
-            "name": "Kyrie Verd",
-            "slot": "Main weapon",
-            "type": "Sword & Shield"
-        },
-        {
-            "decorations": [
-                "Critical Jewel III [3]",
-                "Expert Jewel III [3]",
-                "Guardian/Dragon Jwl [3]"
             ],
             "name": "Kyrie Verd",
             "slot": "Side weapon",

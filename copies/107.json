@@ -148,8 +148,8 @@
             "Lucky Meal",
             "Insurance Meal",
             "Defender Meal (Hi)",
-            "Rider Meal",
-            "Bulldozer Meal"
+            "Iron Carver Meal",
+            "Top Cat Meal"
         ],
         "stamina": 150
     },
@@ -235,7 +235,7 @@
             "name": "Thunder Attack"
         }
     ],
-    "updated": 1798152443,
+    "updated": 1798152462,
     "weapons": [
         {
             "decorations": [

@@ -39,7 +39,7 @@
         {
             "decorations": [
                 "Satiated Jewel [1]",
-                "Gobbler Jewel [1]",
+                "Satiated Jewel [1]",
                 "Gobbler Jewel [1]"
             ],
             "name": "G. Arkveld Vambraces β",
@@ -79,7 +79,7 @@
         {
             "decorations": [
                 "Chain Jewel [3]",
-                "Satiated Jewel [1]",
+                "Gobbler Jewel [1]",
                 "Medicine Jewel [1]"
             ],
             "name": "Gore Greaves β",
@@ -131,7 +131,7 @@
         ],
         "slot": "Charm"
     },
-    "loadout": "4.1_HuntingHorn",
+    "loadout": "4.1_ReyDau",
     "mantle": "Corrupted Mantle",
     "meal": {
         "attack": 5,
@@ -180,12 +180,12 @@
         {
             "level": 3,
             "max": 3,
-            "name": "Speed Eating"
+            "name": "Slugger"
         },
         {
             "level": 3,
             "max": 3,
-            "name": "Stamina Thief"
+            "name": "Speed Eating"
         },
         {
             "level": 2,
@@ -214,11 +214,6 @@
         },
         {
             "level": 1,
-            "max": 2,
-            "name": "Horn Maestro"
-        },
-        {
-            "level": 1,
             "max": 1,
             "name": "Master's Touch"
         },
@@ -233,7 +228,7 @@
             "name": "Shock Absorber"
         }
     ],
-    "updated": 1798146755,
+    "updated": 1798146767,
     "weapons": [
         {
             "decorations": [
@@ -241,23 +236,22 @@
                 "Attack Jewel II [2]",
                 "Critical Jewel [1]"
             ],
-            "element": "Thunder",
+            "element": "Ice",
             "melodies": [
                 "Self-Improvement",
-                "Attack Up (S)",
-                "Fire Res (L)",
+                "Health Recovery (S)",
+                "Recovery Speed (S)",
+                "Elem Attack Boost",
+                "Divine Protection",
+                "Thunder Res (L)",
                 "Sonic Waves",
                 "Offset Melody"
             ],
-            "name": "Perun Clairhorn",
+            "name": "Precipice Kovira",
             "skills": [
                 {
                     "level": 3,
-                    "name": "Stamina Thief"
-                },
-                {
-                    "level": 1,
-                    "name": "Horn Maestro"
+                    "name": "Slugger"
                 }
             ],
             "slot": "Main weapon",
@@ -267,9 +261,9 @@
             "decorations": [
                 "Critical Jewel III [3]",
                 "Expert Jewel III [3]",
-                "Guardian/Stream Jwl [3]"
+                "Mind's Eye Jwl III [3]"
             ],
-            "element": "Water",
+            "element": "Ice",
             "name": "Kyrie Verd",
             "production": [
                 "Attack Infusion",

@@ -12,6 +12,7 @@
   h1, h2, .name { font-family: "Bahnschrift", "Arial Narrow", system-ui, sans-serif; line-height: 1.15; }
   h1 { font-size: 40px; margin: 0; }
   h2 { font-size: 24px; margin: 40px 0 4px; }
+  #loadout { font: 600 27px/1.2 "Bahnschrift", "Arial Narrow", system-ui, sans-serif; color: var(--accent); margin: 8px 0 0; overflow-wrap: anywhere; }
   #updated { color: var(--muted); margin: 6px 0 0; }
   .item { display: grid; grid-template-columns: 130px 1fr; gap: 4px 20px; padding: 14px 0; border-top: 1px solid var(--line); }
   .slot, .decos { color: var(--muted); }
@@ -27,6 +28,7 @@
 <body>
 <main>
   <h1>Current Hunter Gear</h1>
+  <p id="loadout" hidden></p>
   <p id="updated">Loading gear…</p>
   <div id="gear"></div>
 </main>
@@ -51,6 +53,9 @@
     return row;
   }
   function showGear(g) {
+    const loadout = document.getElementById("loadout");
+    loadout.hidden = !g.loadout;
+    loadout.textContent = g.loadout ? `Loadout: ${g.loadout}` : "";
     document.getElementById("updated").textContent = "Last changed " +
       new Date(g.updated * 1000).toLocaleString([], { dateStyle: "medium", timeStyle: "short" });
     const box = document.getElementById("gear");
@@ -83,19 +88,34 @@
     return [`https://api.github.com/repos/${owner}/${repo}/contents/gear.json?ref=gear`,
             `https://raw.githubusercontent.com/${owner}/${repo}/gear/gear.json`];
   }
+  // Open pages check for new gear by themselves. 90 seconds stays inside GitHub's 60-an-hour limit.
+  const CHECK_EVERY = 90_000;
+  let shown = 0, lastCheck = 0;
+
   async function load() {
+    lastCheck = Date.now();
     const note = document.getElementById("updated");
     let missing = false;
     for (const url of gearUrls(location.hostname, location.pathname)) {
       try {
         const reply = await fetch(url, { headers: { Accept: "application/vnd.github.raw+json" } });
-        if (reply.ok) return showGear(await reply.json());
+        if (reply.ok) {
+          const gear = await reply.json();
+          if (gear.updated > shown) { showGear(gear); shown = gear.updated; } // never swap in an older copy
+          return;
+        }
         missing = reply.status === 404;
       } catch { missing = false; }
     }
+    if (shown) return; // keep showing the last gear if a later check fails
     note.textContent = missing ? "No gear has been shared yet." : "Gear isn't available right now. Try again in a few minutes.";
   }
+  function checkIfDue() {
+    if (!document.hidden && Date.now() - lastCheck >= CHECK_EVERY) load();
+  }
   load();
+  setInterval(checkIfDue, 5000);
+  document.addEventListener("visibilitychange", checkIfDue);
 </script>
 </body>
 </html>

@@ -13,6 +13,7 @@
   h1 { font-size: 40px; margin: 0; }
   h2 { font-size: 24px; margin: 40px 0 4px; }
   #loadout { font: 600 27px/1.2 "Bahnschrift", "Arial Narrow", system-ui, sans-serif; color: var(--accent); margin: 8px 0 0; overflow-wrap: anywhere; }
+  #checked { color: var(--muted); font-size: 14px; margin: 2px 0 0; }
   #updated { color: var(--muted); margin: 6px 0 0; }
   .item { display: grid; grid-template-columns: 130px 1fr; gap: 4px 20px; padding: 14px 0; border-top: 1px solid var(--line); }
   .slot, .decos { color: var(--muted); }
@@ -30,6 +31,7 @@
   <h1>Current Hunter Gear</h1>
   <p id="loadout" hidden></p>
   <p id="updated">Loading gear…</p>
+  <p id="checked"></p>
   <div id="gear"></div>
 </main>
 <script>
@@ -88,8 +90,13 @@
     return [`https://api.github.com/repos/${owner}/${repo}/contents/gear.json?ref=gear`,
             `https://raw.githubusercontent.com/${owner}/${repo}/gear/gear.json`];
   }
-  // Open pages check for new gear by themselves. 90 seconds stays inside GitHub's 60-an-hour limit.
-  const CHECK_EVERY = 90_000;
+  // Open pages check for new gear by themselves. 75 seconds stays inside GitHub's 60-an-hour limit.
+  // This keeps going in the background, because browsers count a window covered by a game as hidden.
+  const CHECK_EVERY = 75_000;
+  function showChecked() {
+    document.getElementById("checked").textContent = "Updates by itself. Last checked " +
+      new Date().toLocaleTimeString([], { hour: "numeric", minute: "2-digit", second: "2-digit" });
+  }
   let shown = 0, lastCheck = 0;
 
   async function load() {
@@ -98,10 +105,11 @@
     let missing = false;
     for (const url of gearUrls(location.hostname, location.pathname)) {
       try {
-        const reply = await fetch(url, { headers: { Accept: "application/vnd.github.raw+json" } });
+        const reply = await fetch(url, { headers: { Accept: "application/vnd.github.raw+json" }, cache: "no-cache" });
         if (reply.ok) {
           const gear = await reply.json();
           if (gear.updated > shown) { showGear(gear); shown = gear.updated; } // never swap in an older copy
+          showChecked();
           return;
         }
         missing = reply.status === 404;
@@ -111,7 +119,7 @@
     note.textContent = missing ? "No gear has been shared yet." : "Gear isn't available right now. Try again in a few minutes.";
   }
   function checkIfDue() {
-    if (!document.hidden && Date.now() - lastCheck >= CHECK_EVERY) load();
+    if (Date.now() - lastCheck >= CHECK_EVERY) load();
   }
   load();
   setInterval(checkIfDue, 5000);

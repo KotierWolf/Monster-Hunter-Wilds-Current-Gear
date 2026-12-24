@@ -141,8 +141,8 @@
             "Lucky Meal",
             "Insurance Meal",
             "Defender Meal (Hi)",
-            "Bulldozer Meal",
-            "Hardy Meal"
+            "Riser Meal",
+            "Piping-Hot Meal"
         ],
         "stamina": 150
     },
@@ -233,7 +233,7 @@
             "name": "Shock Absorber"
         }
     ],
-    "updated": 1798149196,
+    "updated": 1798149585,
     "weapons": [
         {
             "decorations": [

@@ -82,50 +82,54 @@
       section("Meal", [item({ slot: "Active meal", name: stats.filter(s => s[1] > 0).map(s => `${s[0]} +${s[1]}`).join(", ") || "Meal effects", decorations: m.skills })]);
     } else section("Meal", [make("p", "decos", "No meal active.")]);
   }
-  // Open pages check for new gear every 30 seconds, also in the background, because browsers count a
-  // window covered by a game as hidden. GitHub's API is freshest but allows only 60 requests an hour
-  // per viewer, so it gets every third check. The others read one of the uploader's 20 copies, a
-  // different one each time because GitHub caches every file for 5 minutes.
-  const CHECK_EVERY = 30_000, COPIES = 20;
-  function gearUrls(host, path, check, now) {
+  // Open pages check for new gear every 5 seconds, also in the background, because browsers count a
+  // window covered by a game as hidden. GitHub's API allows only 60 requests an hour per viewer, so it
+  // is asked every 90 seconds. The other checks read one of the uploader's 120 copies, a different one
+  // each time because GitHub caches every file for 5 minutes.
+  const CHECK_EVERY = 5_000, API_EVERY = 90_000, SLOW_DOWN = 60_000, COPIES = 120;
+  function gearUrls(host, path, useApi, now) {
     if (!host.endsWith(".github.io")) return ["gear.json"];
     const owner = host.split(".")[0], repo = path.split("/")[1];
     const api = `https://api.github.com/repos/${owner}/${repo}/contents/gear.json?ref=gear`;
     const raw = `https://raw.githubusercontent.com/${owner}/${repo}/gear/`;
     const copy = `${raw}copies/${Math.floor(now / CHECK_EVERY) % COPIES}.json`;
-    return check % 3 === 0 ? [api, copy, raw + "gear.json"] : [copy];
+    return useApi ? [api, copy, raw + "gear.json"] : [copy];
   }
   function showChecked() {
     document.getElementById("checked").textContent = "Updates by itself. Last checked " +
       new Date().toLocaleTimeString([], { hour: "numeric", minute: "2-digit", second: "2-digit" });
   }
-  let shown = 0, lastCheck = 0, checks = 0;
+  let shown = 0, nextCheck = 0, nextApi = 0, busy = false;
 
   async function load() {
-    lastCheck = Date.now();
+    const now = Date.now(), useApi = now >= nextApi;
+    if (busy || now < nextCheck) return;
+    busy = true;
+    nextCheck = now + CHECK_EVERY;
+    if (useApi) nextApi = now + API_EVERY;
     const note = document.getElementById("updated");
-    let missing = false;
-    for (const url of gearUrls(location.hostname, location.pathname, checks++, lastCheck)) {
+    let missing = false, done = false;
+    for (const url of gearUrls(location.hostname, location.pathname, useApi, now)) {
       try {
-        const reply = await fetch(url, { headers: { Accept: "application/vnd.github.raw+json" }, cache: "no-cache" });
+        const reply = await fetch(url, { headers: { Accept: "application/vnd.github.raw+json" }, cache: "no-cache", signal: AbortSignal.timeout(10_000) });
         if (reply.ok) {
           const gear = await reply.json();
           if (gear.updated > shown) { showGear(gear); shown = gear.updated; } // never swap in an older copy
           showChecked();
-          return;
+          done = true;
+          break;
         }
         missing = reply.status === 404;
+        if (reply.status === 429) nextCheck = now + SLOW_DOWN; // GitHub asked for fewer checks
       } catch { missing = false; }
     }
-    if (shown) return; // keep showing the last gear if a later check fails
-    note.textContent = missing ? "No gear has been shared yet." : "Gear isn't available right now. Try again in a few minutes.";
-  }
-  function checkIfDue() {
-    if (Date.now() - lastCheck >= CHECK_EVERY) load();
+    busy = false;
+    if (done || shown) return; // keep showing the last gear if a later check fails
+    note.textContent = missing ? "No gear has been shared yet." : "Gear isn't available right now. Trying again shortly.";
   }
   load();
-  setInterval(checkIfDue, 1000);
-  document.addEventListener("visibilitychange", checkIfDue);
+  setInterval(load, 500);
+  document.addEventListener("visibilitychange", load);
 </script>
 </body>
 </html>

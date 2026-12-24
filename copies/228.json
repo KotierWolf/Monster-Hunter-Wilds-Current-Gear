@@ -1,0 +1,288 @@
+{
+    "armor": [
+        {
+            "decorations": [
+                "Mighty Jewel [2]",
+                "Satiated Jewel [1]"
+            ],
+            "name": "Arkvulcan Helm γ",
+            "sets": [
+                "Arkveld's Hunger",
+                "Lord's Soul"
+            ],
+            "skills": [
+                {
+                    "level": 3,
+                    "name": "Weakness Exploit"
+                }
+            ],
+            "slot": "Head"
+        },
+        {
+            "decorations": [
+                "Mighty Jewel [2]",
+                "Mighty Jewel [2]"
+            ],
+            "name": "Dahaad Shardmail γ",
+            "sets": [
+                "Jin Dahaad's Revolt",
+                "Lord's Soul"
+            ],
+            "skills": [
+                {
+                    "level": 2,
+                    "name": "Agitator"
+                }
+            ],
+            "slot": "Chest"
+        },
+        {
+            "decorations": [
+                "Satiated Jewel [1]",
+                "Satiated Jewel [1]",
+                "Gobbler Jewel [1]"
+            ],
+            "name": "G. Arkveld Vambraces β",
+            "sets": [
+                "Guardian Arkveld's Vitality",
+                "Guardian's Protection"
+            ],
+            "skills": [
+                {
+                    "level": 2,
+                    "name": "Weakness Exploit"
+                }
+            ],
+            "slot": "Arms"
+        },
+        {
+            "decorations": [
+                "Gobbler Jewel [1]"
+            ],
+            "name": "Dahaad Shardcoil γ",
+            "sets": [
+                "Jin Dahaad's Revolt",
+                "Lord's Soul"
+            ],
+            "skills": [
+                {
+                    "level": 3,
+                    "name": "Agitator"
+                },
+                {
+                    "level": 2,
+                    "name": "Bind Resistance"
+                }
+            ],
+            "slot": "Waist"
+        },
+        {
+            "decorations": [
+                "Chain Jewel [3]",
+                "Gobbler Jewel [1]",
+                "Medicine Jewel [1]"
+            ],
+            "name": "Gore Greaves β",
+            "sets": [
+                "Gore Magala's Tyranny",
+                "Scale Layering"
+            ],
+            "skills": [
+                {
+                    "level": 1,
+                    "name": "Antivirus"
+                },
+                {
+                    "level": 1,
+                    "name": "Flinch Free"
+                }
+            ],
+            "slot": "Legs"
+        }
+    ],
+    "bonuses": [
+        {
+            "effect": "Binding Counter I",
+            "kind": "Set bonus",
+            "name": "Jin Dahaad's Revolt"
+        },
+        {
+            "effect": "Guts (Tenacity)",
+            "kind": "Group skill",
+            "name": "Lord's Soul"
+        }
+    ],
+    "charm": {
+        "decorations": [
+            "Critical Jewel [1]",
+            "Shockproof Jewel [1]",
+            "Friendship Jewel [1]"
+        ],
+        "name": "Golden Age Charm",
+        "skills": [
+            {
+                "level": 1,
+                "name": "Master's Touch"
+            },
+            {
+                "level": 4,
+                "name": "Wide-Range"
+            }
+        ],
+        "slot": "Charm"
+    },
+    "loadout": "4.1_ReyDau",
+    "mantle": "Corrupted Mantle",
+    "meal": {
+        "attack": 5,
+        "defense": 10,
+        "health": 50,
+        "skills": [
+            "Lucky Meal",
+            "Insurance Meal",
+            "Defender Meal (Hi)",
+            "Break-time Meal",
+            "Fortune Hunter Meal"
+        ],
+        "stamina": 150
+    },
+    "skills": [
+        {
+            "level": 5,
+            "max": 5,
+            "name": "Agitator"
+        },
+        {
+            "level": 5,
+            "max": 5,
+            "name": "Attack Boost"
+        },
+        {
+            "level": 5,
+            "max": 5,
+            "name": "Weakness Exploit"
+        },
+        {
+            "level": 5,
+            "max": 5,
+            "name": "Wide-Range"
+        },
+        {
+            "level": 3,
+            "max": 3,
+            "name": "Free Meal"
+        },
+        {
+            "level": 3,
+            "max": 3,
+            "name": "Maximum Might"
+        },
+        {
+            "level": 3,
+            "max": 3,
+            "name": "Slugger"
+        },
+        {
+            "level": 3,
+            "max": 3,
+            "name": "Speed Eating"
+        },
+        {
+            "level": 2,
+            "max": 3,
+            "name": "Bind Resistance"
+        },
+        {
+            "level": 2,
+            "max": 5,
+            "name": "Critical Boost"
+        },
+        {
+            "level": 1,
+            "max": 3,
+            "name": "Antivirus"
+        },
+        {
+            "level": 1,
+            "max": 5,
+            "name": "Burst"
+        },
+        {
+            "level": 1,
+            "max": 3,
+            "name": "Flinch Free"
+        },
+        {
+            "level": 1,
+            "max": 1,
+            "name": "Master's Touch"
+        },
+        {
+            "level": 1,
+            "max": 3,
+            "name": "Recovery Up"
+        },
+        {
+            "level": 1,
+            "max": 1,
+            "name": "Shock Absorber"
+        }
+    ],
+    "updated": 1798146767,
+    "weapons": [
+        {
+            "decorations": [
+                "Attack Jewel III [3]",
+                "Attack Jewel II [2]",
+                "Critical Jewel [1]"
+            ],
+            "element": "Ice",
+            "melodies": [
+                "Self-Improvement",
+                "Health Recovery (S)",
+                "Recovery Speed (S)",
+                "Elem Attack Boost",
+                "Divine Protection",
+                "Thunder Res (L)",
+                "Sonic Waves",
+                "Offset Melody"
+            ],
+            "name": "Precipice Kovira",
+            "skills": [
+                {
+                    "level": 3,
+                    "name": "Slugger"
+                }
+            ],
+            "slot": "Main weapon",
+            "type": "Hunting Horn"
+        },
+        {
+            "decorations": [
+                "Critical Jewel III [3]",
+                "Expert Jewel III [3]",
+                "Mind's Eye Jwl III [3]"
+            ],
+            "element": "Ice",
+            "name": "Kyrie Verd",
+            "production": [
+                "Attack Infusion",
+                "Attack Infusion",
+                "Attack Infusion"
+            ],
+            "reinforcement": [
+                "Attack Boost EX",
+                "Attack Boost EX",
+                "Attack Boost III",
+                "Attack Boost III",
+                "Sharpness/Ammo Boost EX"
+            ],
+            "sets": [
+                "Lord's Soul",
+                "Gore Magala's Tyranny"
+            ],
+            "slot": "Side weapon",
+            "type": "Sword & Shield"
+        }
+    ]
+}

@@ -102,6 +102,11 @@
     ],
     "bonuses": [
         {
+            "effect": "Black Eclipse I",
+            "kind": "Set bonus",
+            "name": "Gore Magala's Tyranny"
+        },
+        {
             "effect": "Binding Counter I",
             "kind": "Set bonus",
             "name": "Jin Dahaad's Revolt"
@@ -154,17 +159,22 @@
         {
             "level": 5,
             "max": 5,
-            "name": "Attack Boost"
-        },
-        {
-            "level": 5,
-            "max": 5,
             "name": "Weakness Exploit"
         },
         {
             "level": 5,
             "max": 5,
             "name": "Wide-Range"
+        },
+        {
+            "level": 4,
+            "max": 5,
+            "name": "Critical Boost"
+        },
+        {
+            "level": 3,
+            "max": 5,
+            "name": "Critical Eye"
         },
         {
             "level": 3,
@@ -179,7 +189,7 @@
         {
             "level": 3,
             "max": 3,
-            "name": "Slicked Blade"
+            "name": "Offensive Guard"
         },
         {
             "level": 3,
@@ -190,11 +200,6 @@
             "level": 2,
             "max": 3,
             "name": "Bind Resistance"
-        },
-        {
-            "level": 2,
-            "max": 5,
-            "name": "Critical Boost"
         },
         {
             "level": 1,
@@ -209,7 +214,7 @@
         {
             "level": 1,
             "max": 3,
-            "name": "Critical Element"
+            "name": "Fire Attack"
         },
         {
             "level": 1,
@@ -232,8 +237,35 @@
             "name": "Shock Absorber"
         }
     ],
-    "updated": 1798154104,
+    "updated": 1798154132,
     "weapons": [
+        {
+            "decorations": [
+                "Critical Jewel III [3]",
+                "Expert Jewel III [3]",
+                "Guardian/Blaze Jwl [3]"
+            ],
+            "element": "Fire",
+            "name": "Kyrie Verd",
+            "production": [
+                "Attack Infusion",
+                "Attack Infusion",
+                "Attack Infusion"
+            ],
+            "reinforcement": [
+                "Attack Boost III",
+                "Attack Boost III",
+                "Attack Boost EX",
+                "Attack Boost EX",
+                "Sharpness/Ammo Boost EX"
+            ],
+            "sets": [
+                "Lord's Soul",
+                "Gore Magala's Tyranny"
+            ],
+            "slot": "Main weapon",
+            "type": "Sword & Shield"
+        },
         {
             "decorations": [
                 "Attack Jewel III [3]",
@@ -259,35 +291,8 @@
                     "name": "Critical Element"
                 }
             ],
-            "slot": "Main weapon",
-            "type": "Hunting Horn"
-        },
-        {
-            "decorations": [
-                "Critical Jewel III [3]",
-                "Expert Jewel III [3]",
-                "Guardian/Blaze Jwl [3]"
-            ],
-            "element": "Fire",
-            "name": "Kyrie Verd",
-            "production": [
-                "Attack Infusion",
-                "Attack Infusion",
-                "Attack Infusion"
-            ],
-            "reinforcement": [
-                "Attack Boost III",
-                "Attack Boost III",
-                "Attack Boost EX",
-                "Attack Boost EX",
-                "Sharpness/Ammo Boost EX"
-            ],
-            "sets": [
-                "Lord's Soul",
-                "Gore Magala's Tyranny"
-            ],
             "slot": "Side weapon",
-            "type": "Sword & Shield"
+            "type": "Hunting Horn"
         }
     ]
 }

@@ -2,19 +2,18 @@
     "armor": [
         {
             "decorations": [
-                "Flayer Jewel [3]",
-                "Sane Jewel [1]",
-                "Sane Jewel [1]"
+                "Mighty Jewel [2]",
+                "Satiated Jewel [1]"
             ],
-            "name": "Sororal Earrings α",
+            "name": "Arkvulcan Helm γ",
             "sets": [
-                "Gore Magala's Tyranny",
-                "Glory's Favor"
+                "Arkveld's Hunger",
+                "Lord's Soul"
             ],
             "skills": [
                 {
-                    "level": 1,
-                    "name": "Burst"
+                    "level": 3,
+                    "name": "Weakness Exploit"
                 }
             ],
             "slot": "Head"
@@ -39,18 +38,18 @@
         },
         {
             "decorations": [
-                "Tenderizer Jewel [3]",
-                "Mighty Jewel [2]",
+                "Satiated Jewel [1]",
+                "Gobbler Jewel [1]",
                 "Gobbler Jewel [1]"
             ],
-            "name": "G. Rathalos Vambraces β",
+            "name": "G. Arkveld Vambraces β",
             "sets": [
-                "Rathalos's Flare",
+                "Guardian Arkveld's Vitality",
                 "Guardian's Protection"
             ],
             "skills": [
                 {
-                    "level": 1,
+                    "level": 2,
                     "name": "Weakness Exploit"
                 }
             ],
@@ -79,19 +78,23 @@
         },
         {
             "decorations": [
-                "Tenderizer Jewel [3]",
-                "Tenderizer Jewel [3]",
-                "Gobbler Jewel [1]"
+                "Chain Jewel [3]",
+                "Satiated Jewel [1]",
+                "Sane Jewel [1]"
             ],
-            "name": "Rathalos Greaves β",
+            "name": "Gore Greaves β",
             "sets": [
-                "Rathalos's Flare",
+                "Gore Magala's Tyranny",
                 "Scale Layering"
             ],
             "skills": [
                 {
-                    "level": 2,
-                    "name": "Evade Window"
+                    "level": 1,
+                    "name": "Antivirus"
+                },
+                {
+                    "level": 1,
+                    "name": "Flinch Free"
                 }
             ],
             "slot": "Legs"
@@ -122,8 +125,8 @@
     "charm": {
         "decorations": [
             "Critical Jewel [1]",
-            "Satiated Jewel [1]",
-            "Shockproof Jewel [1]"
+            "Shockproof Jewel [1]",
+            "Friendship Jewel [1]"
         ],
         "name": "Golden Age Charm",
         "skills": [
@@ -132,13 +135,13 @@
                 "name": "Master's Touch"
             },
             {
-                "level": 1,
-                "name": "Weakness Exploit"
+                "level": 4,
+                "name": "Wide-Range"
             }
         ],
         "slot": "Charm"
     },
-    "loadout": "_Omega2",
+    "loadout": "4.1_Omega[2]",
     "mantle": "Corrupted Mantle",
     "meal": {
         "attack": 5,
@@ -235,13 +238,13 @@
             "name": "Thunder Attack"
         }
     ],
-    "updated": 1798152462,
+    "updated": 1798152603,
     "weapons": [
         {
             "decorations": [
                 "Critical Jewel III [3]",
-                "Shield/Bolt Jewel [3]",
-                "Mind's Eye Jwl III [3]"
+                "Mind's Eye Jwl III [3]",
+                "Shield/Bolt Jewel [3]"
             ],
             "element": "Thunder",
             "name": "Kyrie Verd",
@@ -266,9 +269,9 @@
         },
         {
             "decorations": [
+                "Paralyzer Jwl III [3]",
                 "Critical Jewel III [3]",
-                "Expert Jewel III [3]",
-                "Paralyzer Jwl III [3]"
+                "Expert Jewel III [3]"
             ],
             "element": "Paralysis",
             "name": "Kyrie Verd",

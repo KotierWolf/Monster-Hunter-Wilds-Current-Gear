@@ -39,7 +39,7 @@
         {
             "decorations": [
                 "Satiated Jewel [1]",
-                "Gobbler Jewel [1]",
+                "Satiated Jewel [1]",
                 "Gobbler Jewel [1]"
             ],
             "name": "G. Arkveld Vambraces β",
@@ -79,8 +79,8 @@
         {
             "decorations": [
                 "Chain Jewel [3]",
-                "Satiated Jewel [1]",
-                "Sane Jewel [1]"
+                "Gobbler Jewel [1]",
+                "Medicine Jewel [1]"
             ],
             "name": "Gore Greaves β",
             "sets": [
@@ -101,11 +101,6 @@
         }
     ],
     "bonuses": [
-        {
-            "effect": "Black Eclipse I",
-            "kind": "Set bonus",
-            "name": "Gore Magala's Tyranny"
-        },
         {
             "effect": "Binding Counter I",
             "kind": "Set bonus",
@@ -136,7 +131,7 @@
         ],
         "slot": "Charm"
     },
-    "loadout": "4.1_Omega[2]",
+    "loadout": "4.1_NuUdra",
     "mantle": "Corrupted Mantle",
     "meal": {
         "attack": 5,
@@ -160,17 +155,17 @@
         {
             "level": 5,
             "max": 5,
+            "name": "Attack Boost"
+        },
+        {
+            "level": 5,
+            "max": 5,
             "name": "Weakness Exploit"
         },
         {
             "level": 5,
             "max": 5,
             "name": "Wide-Range"
-        },
-        {
-            "level": 4,
-            "max": 5,
-            "name": "Critical Boost"
         },
         {
             "level": 3,
@@ -180,17 +175,7 @@
         {
             "level": 3,
             "max": 3,
-            "name": "Guard Up"
-        },
-        {
-            "level": 3,
-            "max": 3,
             "name": "Maximum Might"
-        },
-        {
-            "level": 3,
-            "max": 3,
-            "name": "Mind's Eye"
         },
         {
             "level": 3,
@@ -198,14 +183,24 @@
             "name": "Speed Eating"
         },
         {
-            "level": 2,
+            "level": 3,
             "max": 3,
-            "name": "Antivirus"
+            "name": "Stamina Thief"
         },
         {
             "level": 2,
             "max": 3,
             "name": "Bind Resistance"
+        },
+        {
+            "level": 2,
+            "max": 5,
+            "name": "Critical Boost"
+        },
+        {
+            "level": 1,
+            "max": 3,
+            "name": "Antivirus"
         },
         {
             "level": 1,
@@ -219,56 +214,62 @@
         },
         {
             "level": 1,
+            "max": 2,
+            "name": "Horn Maestro"
+        },
+        {
+            "level": 1,
             "max": 1,
             "name": "Master's Touch"
         },
         {
             "level": 1,
-            "max": 1,
-            "name": "Shock Absorber"
+            "max": 3,
+            "name": "Recovery Up"
         },
         {
             "level": 1,
-            "max": 3,
-            "name": "Thunder Attack"
+            "max": 1,
+            "name": "Shock Absorber"
         }
     ],
-    "updated": 1798152943,
+    "updated": 1798153427,
     "weapons": [
         {
             "decorations": [
-                "Critical Jewel III [3]",
-                "Mind's Eye Jwl III [3]",
-                "Shield/Bolt Jewel [3]"
+                "Attack Jewel III [3]",
+                "Attack Jewel II [2]",
+                "Critical Jewel [1]"
             ],
             "element": "Thunder",
-            "name": "Kyrie Verd",
-            "production": [
-                "Attack Infusion",
-                "Attack Infusion",
-                "Attack Infusion"
+            "melodies": [
+                "Self-Improvement",
+                "Attack Up (S)",
+                "Fire Res (L)",
+                "Sonic Waves",
+                "Offset Melody"
             ],
-            "reinforcement": [
-                "Attack Boost EX",
-                "Attack Boost EX",
-                "Attack Boost III",
-                "Attack Boost III",
-                "Sharpness/Ammo Boost EX"
-            ],
-            "sets": [
-                "Lord's Soul",
-                "Gore Magala's Tyranny"
+            "name": "Perun Clairhorn",
+            "skills": [
+                {
+                    "level": 3,
+                    "name": "Stamina Thief"
+                },
+                {
+                    "level": 1,
+                    "name": "Horn Maestro"
+                }
             ],
             "slot": "Main weapon",
-            "type": "Sword & Shield"
+            "type": "Hunting Horn"
         },
         {
             "decorations": [
-                "Paralyzer Jwl III [3]",
                 "Critical Jewel III [3]",
-                "Expert Jewel III [3]"
+                "Expert Jewel III [3]",
+                "Guardian/Stream Jwl [3]"
             ],
-            "element": "Paralysis",
+            "element": "Water",
             "name": "Kyrie Verd",
             "production": [
                 "Attack Infusion",
@@ -276,10 +277,10 @@
                 "Attack Infusion"
             ],
             "reinforcement": [
-                "Attack Boost III",
-                "Attack Boost III",
                 "Attack Boost EX",
                 "Attack Boost EX",
+                "Attack Boost III",
+                "Attack Boost III",
                 "Sharpness/Ammo Boost EX"
             ],
             "sets": [

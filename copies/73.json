@@ -131,7 +131,6 @@
         ],
         "slot": "Charm"
     },
-    "loadout": "4.1_Omega",
     "mantle": "Corrupted Mantle",
     "meal": {
         "attack": 5,
@@ -180,12 +179,12 @@
         {
             "level": 3,
             "max": 3,
-            "name": "Speed Eating"
+            "name": "Slugger"
         },
         {
             "level": 3,
             "max": 3,
-            "name": "Stamina Thief"
+            "name": "Speed Eating"
         },
         {
             "level": 2,
@@ -214,11 +213,6 @@
         },
         {
             "level": 1,
-            "max": 2,
-            "name": "Horn Maestro"
-        },
-        {
-            "level": 1,
             "max": 1,
             "name": "Master's Touch"
         },
@@ -228,7 +222,7 @@
             "name": "Shock Absorber"
         }
     ],
-    "updated": 1798152333,
+    "updated": 1798152425,
     "weapons": [
         {
             "decorations": [
@@ -236,23 +230,22 @@
                 "Attack Jewel II [2]",
                 "Critical Jewel [1]"
             ],
-            "element": "Thunder",
+            "element": "Ice",
             "melodies": [
                 "Self-Improvement",
-                "Attack Up (S)",
-                "Fire Res (L)",
+                "Health Recovery (S)",
+                "Recovery Speed (S)",
+                "Elem Attack Boost",
+                "Divine Protection",
+                "Thunder Res (L)",
                 "Sonic Waves",
                 "Offset Melody"
             ],
-            "name": "Perun Clairhorn",
+            "name": "Precipice Kovira",
             "skills": [
                 {
                     "level": 3,
-                    "name": "Stamina Thief"
-                },
-                {
-                    "level": 1,
-                    "name": "Horn Maestro"
+                    "name": "Slugger"
                 }
             ],
             "slot": "Main weapon",

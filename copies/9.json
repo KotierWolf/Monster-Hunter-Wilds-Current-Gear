@@ -2,10 +2,10 @@
     "armor": [
         {
             "decorations": [
-                "Tenderizer Jewel [3]",
-                "Tenderizer Jewel [3]"
+                "Mighty Jewel [2]",
+                "Satiated Jewel [1]"
             ],
-            "name": "G. Rathalos Helm β",
+            "name": "Arkvulcan Helm γ",
             "slot": "Head"
         },
         {
@@ -18,11 +18,11 @@
         },
         {
             "decorations": [
-                "Chain Jewel [3]",
-                "Mighty Jewel [2]",
+                "Satiated Jewel [1]",
+                "Satiated Jewel [1]",
                 "Gobbler Jewel [1]"
             ],
-            "name": "G. Rathalos Vambraces β",
+            "name": "G. Arkveld Vambraces β",
             "slot": "Arms"
         },
         {
@@ -34,20 +34,15 @@
         },
         {
             "decorations": [
-                "Tenderizer Jewel [3]",
-                "Ranger Jewel [1]",
-                "Gobbler Jewel [1]"
+                "Chain Jewel [3]",
+                "Gobbler Jewel [1]",
+                "Medicine Jewel [1]"
             ],
             "name": "Gore Greaves β",
             "slot": "Legs"
         }
     ],
     "bonuses": [
-        {
-            "effect": "Black Eclipse I",
-            "kind": "Set bonus",
-            "name": "Gore Magala's Tyranny"
-        },
         {
             "effect": "Binding Counter I",
             "kind": "Set bonus",
@@ -57,18 +52,13 @@
             "effect": "Guts (Tenacity)",
             "kind": "Group skill",
             "name": "Lord's Soul"
-        },
-        {
-            "effect": "Scorcher I",
-            "kind": "Set bonus",
-            "name": "Rathalos's Flare"
         }
     ],
     "charm": {
         "decorations": [
             "Critical Jewel [1]",
-            "Friendship Jewel [1]",
-            "Shockproof Jewel [1]"
+            "Shockproof Jewel [1]",
+            "Friendship Jewel [1]"
         ],
         "name": "Golden Age Charm",
         "skills": [
@@ -83,7 +73,7 @@
         ],
         "slot": "Charm"
     },
-    "loadout": "4.0_Gogmazios",
+    "loadout": "4.1_Arkveld",
     "mantle": "Corrupted Mantle",
     "meal": {
         "attack": 5,
@@ -107,6 +97,11 @@
         {
             "level": 5,
             "max": 5,
+            "name": "Attack Boost"
+        },
+        {
+            "level": 5,
+            "max": 5,
             "name": "Weakness Exploit"
         },
         {
@@ -115,14 +110,9 @@
             "name": "Wide-Range"
         },
         {
-            "level": 4,
-            "max": 5,
-            "name": "Critical Boost"
-        },
-        {
             "level": 3,
             "max": 3,
-            "name": "Guard Up"
+            "name": "Free Meal"
         },
         {
             "level": 3,
@@ -132,17 +122,22 @@
         {
             "level": 3,
             "max": 3,
-            "name": "Mind's Eye"
+            "name": "Speed Eating"
         },
         {
             "level": 3,
             "max": 3,
-            "name": "Speed Eating"
+            "name": "Stamina Thief"
         },
         {
             "level": 2,
             "max": 3,
             "name": "Bind Resistance"
+        },
+        {
+            "level": 2,
+            "max": 5,
+            "name": "Critical Boost"
         },
         {
             "level": 1,
@@ -157,12 +152,12 @@
         {
             "level": 1,
             "max": 3,
-            "name": "Fire Attack"
+            "name": "Flinch Free"
         },
         {
             "level": 1,
-            "max": 3,
-            "name": "Flinch Free"
+            "max": 2,
+            "name": "Horn Maestro"
         },
         {
             "level": 1,
@@ -171,8 +166,8 @@
         },
         {
             "level": 1,
-            "max": 1,
-            "name": "Outdoorsman"
+            "max": 3,
+            "name": "Recovery Up"
         },
         {
             "level": 1,
@@ -180,23 +175,23 @@
             "name": "Shock Absorber"
         }
     ],
-    "updated": 1798106876,
+    "updated": 1798106956,
     "weapons": [
         {
             "decorations": [
-                "Shield/Blaze Jewel [3]",
-                "Critical Jewel III [3]",
-                "Mind's Eye Jwl III [3]"
+                "Attack Jewel III [3]",
+                "Attack Jewel II [2]",
+                "Critical Jewel [1]"
             ],
-            "name": "Kyrie Verd",
+            "name": "Perun Clairhorn",
             "slot": "Main weapon",
-            "type": "Sword & Shield"
+            "type": "Hunting Horn"
         },
         {
             "decorations": [
                 "Critical Jewel III [3]",
-                "Critical Jewel II [2]",
-                "Rzr Sharp/Dragon Jwl [3]"
+                "Expert Jewel III [3]",
+                "Guardian/Dragon Jwl [3]"
             ],
             "name": "Kyrie Verd",
             "slot": "Side weapon",

@@ -84,7 +84,6 @@
         ],
         "slot": "Charm"
     },
-    "loadout": "_Omega2",
     "mantle": "Corrupted Mantle",
     "meal": {
         "attack": 5,
@@ -117,8 +116,8 @@
         },
         {
             "level": 3,
-            "max": 3,
-            "name": "Guard Up"
+            "max": 5,
+            "name": "Critical Eye"
         },
         {
             "level": 3,
@@ -128,7 +127,7 @@
         {
             "level": 3,
             "max": 3,
-            "name": "Mind's Eye"
+            "name": "Paralysis Attack"
         },
         {
             "level": 3,
@@ -174,20 +173,15 @@
             "level": 1,
             "max": 1,
             "name": "Shock Absorber"
-        },
-        {
-            "level": 1,
-            "max": 3,
-            "name": "Thunder Attack"
         }
     ],
-    "updated": 1798139508,
+    "updated": 1798139526,
     "weapons": [
         {
             "decorations": [
                 "Critical Jewel III [3]",
-                "Shield/Bolt Jewel [3]",
-                "Mind's Eye Jwl III [3]"
+                "Expert Jewel III [3]",
+                "Paralyzer Jwl III [3]"
             ],
             "name": "Kyrie Verd",
             "slot": "Main weapon",
@@ -196,8 +190,8 @@
         {
             "decorations": [
                 "Critical Jewel III [3]",
-                "Expert Jewel III [3]",
-                "Paralyzer Jwl III [3]"
+                "Shield/Bolt Jewel [3]",
+                "Mind's Eye Jwl III [3]"
             ],
             "name": "Kyrie Verd",
             "slot": "Side weapon",

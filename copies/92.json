@@ -39,7 +39,7 @@
         {
             "decorations": [
                 "Satiated Jewel [1]",
-                "Satiated Jewel [1]",
+                "Gobbler Jewel [1]",
                 "Gobbler Jewel [1]"
             ],
             "name": "G. Arkveld Vambraces β",
@@ -79,7 +79,7 @@
         {
             "decorations": [
                 "Chain Jewel [3]",
-                "Gobbler Jewel [1]",
+                "Satiated Jewel [1]",
                 "Medicine Jewel [1]"
             ],
             "name": "Gore Greaves β",
@@ -131,7 +131,7 @@
         ],
         "slot": "Charm"
     },
-    "loadout": "4.1_Arkveld",
+    "loadout": "4.1_HuntingHorn",
     "mantle": "Corrupted Mantle",
     "meal": {
         "attack": 5,
@@ -233,7 +233,7 @@
             "name": "Shock Absorber"
         }
     ],
-    "updated": 1798146723,
+    "updated": 1798146755,
     "weapons": [
         {
             "decorations": [
@@ -267,9 +267,9 @@
             "decorations": [
                 "Critical Jewel III [3]",
                 "Expert Jewel III [3]",
-                "Guardian/Dragon Jwl [3]"
+                "Guardian/Stream Jwl [3]"
             ],
-            "element": "Dragon",
+            "element": "Water",
             "name": "Kyrie Verd",
             "production": [
                 "Attack Infusion",
@@ -277,10 +277,10 @@
                 "Attack Infusion"
             ],
             "reinforcement": [
-                "Attack Boost III",
-                "Attack Boost III",
                 "Attack Boost EX",
                 "Attack Boost EX",
+                "Attack Boost III",
+                "Attack Boost III",
                 "Sharpness/Ammo Boost EX"
             ],
             "sets": [

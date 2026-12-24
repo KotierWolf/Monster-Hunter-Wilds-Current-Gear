@@ -44,11 +44,6 @@
     ],
     "bonuses": [
         {
-            "effect": "Black Eclipse I",
-            "kind": "Set bonus",
-            "name": "Gore Magala's Tyranny"
-        },
-        {
             "effect": "Binding Counter I",
             "kind": "Set bonus",
             "name": "Jin Dahaad's Revolt"
@@ -101,22 +96,17 @@
         {
             "level": 5,
             "max": 5,
+            "name": "Attack Boost"
+        },
+        {
+            "level": 5,
+            "max": 5,
             "name": "Weakness Exploit"
         },
         {
             "level": 5,
             "max": 5,
             "name": "Wide-Range"
-        },
-        {
-            "level": 4,
-            "max": 5,
-            "name": "Critical Boost"
-        },
-        {
-            "level": 3,
-            "max": 5,
-            "name": "Critical Eye"
         },
         {
             "level": 3,
@@ -131,17 +121,22 @@
         {
             "level": 3,
             "max": 3,
-            "name": "Offensive Guard"
+            "name": "Speed Eating"
         },
         {
             "level": 3,
             "max": 3,
-            "name": "Speed Eating"
+            "name": "Stamina Thief"
         },
         {
             "level": 2,
             "max": 3,
             "name": "Bind Resistance"
+        },
+        {
+            "level": 2,
+            "max": 5,
+            "name": "Critical Boost"
         },
         {
             "level": 1,
@@ -156,12 +151,12 @@
         {
             "level": 1,
             "max": 3,
-            "name": "Dragon Attack"
+            "name": "Flinch Free"
         },
         {
             "level": 1,
-            "max": 3,
-            "name": "Flinch Free"
+            "max": 2,
+            "name": "Horn Maestro"
         },
         {
             "level": 1,
@@ -179,18 +174,8 @@
             "name": "Shock Absorber"
         }
     ],
-    "updated": 1798090518,
+    "updated": 1798090623,
     "weapons": [
-        {
-            "decorations": [
-                "Critical Jewel III [3]",
-                "Expert Jewel III [3]",
-                "Guardian/Dragon Jwl [3]"
-            ],
-            "name": "Kyrie Verd",
-            "slot": "Main weapon",
-            "type": "Sword & Shield"
-        },
         {
             "decorations": [
                 "Attack Jewel III [3]",
@@ -198,8 +183,18 @@
                 "Critical Jewel [1]"
             ],
             "name": "Perun Clairhorn",
-            "slot": "Side weapon",
+            "slot": "Main weapon",
             "type": "Hunting Horn"
+        },
+        {
+            "decorations": [
+                "Critical Jewel III [3]",
+                "Expert Jewel III [3]",
+                "Guardian/Stream Jwl [3]"
+            ],
+            "name": "Kyrie Verd",
+            "slot": "Side weapon",
+            "type": "Sword & Shield"
         }
     ]
 }

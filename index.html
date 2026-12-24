@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Current Hunter Gear</title>
+<style>
+  :root { --bg: #1d2421; --line: #3d4944; --text: #f1eee4; --muted: #abb5ae; --accent: #ff7a5c; }
+  * { box-sizing: border-box; }
+  body { margin: 0; background: var(--bg); color: var(--text); font: 17px/1.5 "Segoe UI", system-ui, sans-serif; }
+  main { max-width: 760px; margin: 0 auto; padding: 40px 20px 64px; }
+  h1, h2, .name { font-family: "Bahnschrift", "Arial Narrow", system-ui, sans-serif; line-height: 1.15; }
+  h1 { font-size: 40px; margin: 0; }
+  h2 { font-size: 24px; margin: 40px 0 4px; }
+  #updated { color: var(--muted); margin: 6px 0 0; }
+  .item { display: grid; grid-template-columns: 130px 1fr; gap: 4px 20px; padding: 14px 0; border-top: 1px solid var(--line); }
+  .slot, .decos { color: var(--muted); }
+  .name { font-size: 21px; font-weight: 600; }
+  .weapon .name { font-size: 27px; color: var(--accent); }
+  ul { list-style: none; margin: 4px 0 0; padding: 0; }
+  @media (max-width: 520px) { .item { grid-template-columns: 1fr; } h1 { font-size: 32px; } }
+</style>
+</head>
+<body>
+<main>
+  <h1>Current Hunter Gear</h1>
+  <p id="updated">Loading gear…</p>
+  <div id="gear"></div>
+</main>
+<script>
+  const make = (tag, cls, text) => {
+    const e = document.createElement(tag);
+    if (cls) e.className = cls;
+    if (text) e.textContent = text;
+    return e;
+  };
+  function item(g, extra = "") {
+    const row = make("div", "item " + extra), body = make("div");
+    row.append(make("div", "slot", g.slot), body);
+    body.append(make("div", "name", g.name || "Nothing equipped"));
+    if (g.type) body.append(make("div", "decos", g.type));
+    const lines = [...(g.skills || []).map(s => `${s.name} Lv ${s.level}`), ...(g.decorations || [])];
+    if (lines.length) {
+      const ul = make("ul", "decos");
+      lines.forEach(l => ul.append(make("li", "", l)));
+      body.append(ul);
+    }
+    return row;
+  }
+  function showGear(g) {
+    document.getElementById("updated").textContent = "Last changed " +
+      new Date(g.updated * 1000).toLocaleString([], { dateStyle: "medium", timeStyle: "short" });
+    const box = document.getElementById("gear");
+    const section = (title, rows) => box.append(make("h2", "", title), ...rows);
+    box.replaceChildren();
+    section("Weapons", (g.weapons || []).map(w => item(w, "weapon")));
+    section("Armor", (g.armor || []).map(a => item(a)));
+    if (g.charm) section("Charm", [item(g.charm)]);
+    section("Mantle", [item({ slot: "Mantle", name: g.mantle })]);
+  }
+  // On owner.github.io/repo/ the gear lives in gear.json on that repository's "gear" branch.
+  // The API is freshest but allows 60 requests an hour per viewer; the raw file can lag a few minutes.
+  function gearUrls(host, path) {
+    if (!host.endsWith(".github.io")) return ["gear.json"];
+    const owner = host.split(".")[0], repo = path.split("/")[1];
+    return [`https://api.github.com/repos/${owner}/${repo}/contents/gear.json?ref=gear`,
+            `https://raw.githubusercontent.com/${owner}/${repo}/gear/gear.json`];
+  }
+  async function load() {
+    const note = document.getElementById("updated");
+    let missing = false;
+    for (const url of gearUrls(location.hostname, location.pathname)) {
+      try {
+        const reply = await fetch(url, { headers: { Accept: "application/vnd.github.raw+json" } });
+        if (reply.ok) return showGear(await reply.json());
+        missing = reply.status === 404;
+      } catch { missing = false; }
+    }
+    note.textContent = missing ? "No gear has been shared yet." : "Gear isn't available right now. Try again in a few minutes.";
+  }
+  load();
+</script>
+</body>
+</html>

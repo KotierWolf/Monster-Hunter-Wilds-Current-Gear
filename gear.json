@@ -3,39 +3,37 @@
         {
             "decorations": [
                 "Mighty Jewel [2]",
-                "Satiated Jewel [1]"
+                "Sane Jewel [1]"
             ],
             "name": "Arkvulcan Helm γ",
             "slot": "Head"
         },
         {
             "decorations": [
-                "Mighty Jewel [2]",
                 "Mighty Jewel [2]"
             ],
-            "name": "Dahaad Shardmail γ",
+            "name": "Numinous Shroud β",
             "slot": "Chest"
         },
         {
             "decorations": [
-                "Satiated Jewel [1]",
-                "Satiated Jewel [1]",
-                "Gobbler Jewel [1]"
+                "Shockproof Jewel [1]",
+                "Sane Jewel [1]"
             ],
-            "name": "G. Arkveld Vambraces β",
+            "name": "Arkvulcan Vambraces γ",
             "slot": "Arms"
         },
         {
             "decorations": [
-                "Gobbler Jewel [1]"
+                "Mighty Jewel [2]"
             ],
-            "name": "Dahaad Shardcoil γ",
+            "name": "Numinous Overlay β",
             "slot": "Waist"
         },
         {
             "decorations": [
                 "Chain Jewel [3]",
-                "Gobbler Jewel [1]",
+                "Recovery Jewel [1]",
                 "Medicine Jewel [1]"
             ],
             "name": "Gore Greaves β",
@@ -174,17 +172,17 @@
             "name": "Shock Absorber"
         }
     ],
-    "updated": 1798091766,
+    "updated": 1798091921,
     "weapons": [
         {
             "decorations": [
-                "Attack Jewel III [3]",
-                "Attack Jewel II [2]",
-                "Critical Jewel [1]"
+                "Critical Jewel III [3]",
+                "Expert Jewel III [3]",
+                "Guardian/Stream Jwl [3]"
             ],
-            "name": "Perun Clairhorn",
+            "name": "Kyrie Verd",
             "slot": "Main weapon",
-            "type": "Hunting Horn"
+            "type": "Sword & Shield"
         },
         {
             "decorations": [

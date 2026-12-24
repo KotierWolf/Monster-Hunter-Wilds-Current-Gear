@@ -83,6 +83,7 @@
         ],
         "slot": "Charm"
     },
+    "loadout": "4.0_Gogmazios",
     "mantle": "Corrupted Mantle",
     "meal": {
         "attack": 5,
@@ -179,7 +180,7 @@
             "name": "Shock Absorber"
         }
     ],
-    "updated": 1798104546,
+    "updated": 1798106876,
     "weapons": [
         {
             "decorations": [

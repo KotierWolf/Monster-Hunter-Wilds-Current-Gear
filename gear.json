@@ -1,0 +1,88 @@
+{
+    "armor": [
+        {
+            "decorations": [
+                "Mighty Jewel [2]",
+                "Satiated Jewel [1]"
+            ],
+            "name": "Arkvulcan Helm γ",
+            "slot": "Head"
+        },
+        {
+            "decorations": [
+                "Mighty Jewel [2]",
+                "Mighty Jewel [2]"
+            ],
+            "name": "Dahaad Shardmail γ",
+            "slot": "Chest"
+        },
+        {
+            "decorations": [
+                "Satiated Jewel [1]",
+                "Satiated Jewel [1]",
+                "Gobbler Jewel [1]"
+            ],
+            "name": "G. Arkveld Vambraces β",
+            "slot": "Arms"
+        },
+        {
+            "decorations": [
+                "Gobbler Jewel [1]"
+            ],
+            "name": "Dahaad Shardcoil γ",
+            "slot": "Waist"
+        },
+        {
+            "decorations": [
+                "Chain Jewel [3]",
+                "Gobbler Jewel [1]",
+                "Medicine Jewel [1]"
+            ],
+            "name": "Gore Greaves β",
+            "slot": "Legs"
+        }
+    ],
+    "charm": {
+        "decorations": [
+            "Critical Jewel [1]",
+            "Shockproof Jewel [1]",
+            "Friendship Jewel [1]"
+        ],
+        "name": "Golden Age Charm",
+        "skills": [
+            {
+                "level": 1,
+                "name": "Master's Touch"
+            },
+            {
+                "level": 4,
+                "name": "Wide-Range"
+            }
+        ],
+        "slot": "Charm"
+    },
+    "mantle": "Corrupted Mantle",
+    "updated": 1798090148,
+    "weapons": [
+        {
+            "decorations": [
+                "Critical Jewel III [3]",
+                "Expert Jewel III [3]",
+                "Guardian/Dragon Jwl [3]"
+            ],
+            "name": "Kyrie Verd",
+            "slot": "Main weapon",
+            "type": "Sword & Shield"
+        },
+        {
+            "decorations": [
+                "Attack Jewel III [3]",
+                "Attack Jewel II [2]",
+                "Critical Jewel [1]"
+            ],
+            "name": "Perun Clairhorn",
+            "slot": "Side weapon",
+            "type": "Hunting Horn"
+        }
+    ]
+}

@@ -44,6 +44,11 @@
     ],
     "bonuses": [
         {
+            "effect": "Black Eclipse I",
+            "kind": "Set bonus",
+            "name": "Gore Magala's Tyranny"
+        },
+        {
             "effect": "Binding Counter I",
             "kind": "Set bonus",
             "name": "Jin Dahaad's Revolt"
@@ -73,7 +78,6 @@
         ],
         "slot": "Charm"
     },
-    "loadout": "4.1_NuUdra",
     "mantle": "Corrupted Mantle",
     "meal": {
         "attack": 5,
@@ -97,17 +101,22 @@
         {
             "level": 5,
             "max": 5,
-            "name": "Attack Boost"
-        },
-        {
-            "level": 5,
-            "max": 5,
             "name": "Weakness Exploit"
         },
         {
             "level": 5,
             "max": 5,
             "name": "Wide-Range"
+        },
+        {
+            "level": 4,
+            "max": 5,
+            "name": "Critical Boost"
+        },
+        {
+            "level": 3,
+            "max": 5,
+            "name": "Critical Eye"
         },
         {
             "level": 3,
@@ -122,22 +131,17 @@
         {
             "level": 3,
             "max": 3,
-            "name": "Speed Eating"
+            "name": "Offensive Guard"
         },
         {
             "level": 3,
             "max": 3,
-            "name": "Stamina Thief"
+            "name": "Speed Eating"
         },
         {
             "level": 2,
             "max": 3,
             "name": "Bind Resistance"
-        },
-        {
-            "level": 2,
-            "max": 5,
-            "name": "Critical Boost"
         },
         {
             "level": 1,
@@ -156,11 +160,6 @@
         },
         {
             "level": 1,
-            "max": 2,
-            "name": "Horn Maestro"
-        },
-        {
-            "level": 1,
             "max": 1,
             "name": "Master's Touch"
         },
@@ -173,20 +172,15 @@
             "level": 1,
             "max": 1,
             "name": "Shock Absorber"
+        },
+        {
+            "level": 1,
+            "max": 3,
+            "name": "Water Attack"
         }
     ],
-    "updated": 1798144594,
+    "updated": 1798144616,
     "weapons": [
-        {
-            "decorations": [
-                "Attack Jewel III [3]",
-                "Attack Jewel II [2]",
-                "Critical Jewel [1]"
-            ],
-            "name": "Perun Clairhorn",
-            "slot": "Main weapon",
-            "type": "Hunting Horn"
-        },
         {
             "decorations": [
                 "Critical Jewel III [3]",
@@ -194,8 +188,18 @@
                 "Guardian/Stream Jwl [3]"
             ],
             "name": "Kyrie Verd",
-            "slot": "Side weapon",
+            "slot": "Main weapon",
             "type": "Sword & Shield"
+        },
+        {
+            "decorations": [
+                "Attack Jewel III [3]",
+                "Attack Jewel II [2]",
+                "Critical Jewel [1]"
+            ],
+            "name": "Perun Clairhorn",
+            "slot": "Side weapon",
+            "type": "Hunting Horn"
         }
     ]
 }

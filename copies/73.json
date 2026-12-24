@@ -136,6 +136,7 @@
         ],
         "slot": "Charm"
     },
+    "loadout": "4.1_Omega[2]",
     "mantle": "Corrupted Mantle",
     "meal": {
         "attack": 5,
@@ -173,13 +174,13 @@
         },
         {
             "level": 3,
-            "max": 5,
-            "name": "Critical Eye"
+            "max": 3,
+            "name": "Free Meal"
         },
         {
             "level": 3,
             "max": 3,
-            "name": "Free Meal"
+            "name": "Guard Up"
         },
         {
             "level": 3,
@@ -189,7 +190,7 @@
         {
             "level": 3,
             "max": 3,
-            "name": "Paralysis Attack"
+            "name": "Mind's Eye"
         },
         {
             "level": 3,
@@ -225,37 +226,15 @@
             "level": 1,
             "max": 1,
             "name": "Shock Absorber"
+        },
+        {
+            "level": 1,
+            "max": 3,
+            "name": "Thunder Attack"
         }
     ],
-    "updated": 1798152893,
+    "updated": 1798152943,
     "weapons": [
-        {
-            "decorations": [
-                "Paralyzer Jwl III [3]",
-                "Critical Jewel III [3]",
-                "Expert Jewel III [3]"
-            ],
-            "element": "Paralysis",
-            "name": "Kyrie Verd",
-            "production": [
-                "Attack Infusion",
-                "Attack Infusion",
-                "Attack Infusion"
-            ],
-            "reinforcement": [
-                "Attack Boost III",
-                "Attack Boost III",
-                "Attack Boost EX",
-                "Attack Boost EX",
-                "Sharpness/Ammo Boost EX"
-            ],
-            "sets": [
-                "Lord's Soul",
-                "Gore Magala's Tyranny"
-            ],
-            "slot": "Main weapon",
-            "type": "Sword & Shield"
-        },
         {
             "decorations": [
                 "Critical Jewel III [3]",
@@ -274,6 +253,33 @@
                 "Attack Boost EX",
                 "Attack Boost III",
                 "Attack Boost III",
+                "Sharpness/Ammo Boost EX"
+            ],
+            "sets": [
+                "Lord's Soul",
+                "Gore Magala's Tyranny"
+            ],
+            "slot": "Main weapon",
+            "type": "Sword & Shield"
+        },
+        {
+            "decorations": [
+                "Paralyzer Jwl III [3]",
+                "Critical Jewel III [3]",
+                "Expert Jewel III [3]"
+            ],
+            "element": "Paralysis",
+            "name": "Kyrie Verd",
+            "production": [
+                "Attack Infusion",
+                "Attack Infusion",
+                "Attack Infusion"
+            ],
+            "reinforcement": [
+                "Attack Boost III",
+                "Attack Boost III",
+                "Attack Boost EX",
+                "Attack Boost EX",
                 "Sharpness/Ammo Boost EX"
             ],
             "sets": [

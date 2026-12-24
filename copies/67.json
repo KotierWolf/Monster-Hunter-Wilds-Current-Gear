@@ -73,7 +73,6 @@
         ],
         "slot": "Charm"
     },
-    "loadout": "4.1_Arkveld",
     "mantle": "Corrupted Mantle",
     "meal": {
         "attack": 5,
@@ -122,12 +121,12 @@
         {
             "level": 3,
             "max": 3,
-            "name": "Speed Eating"
+            "name": "Slugger"
         },
         {
             "level": 3,
             "max": 3,
-            "name": "Stamina Thief"
+            "name": "Speed Eating"
         },
         {
             "level": 2,
@@ -156,11 +155,6 @@
         },
         {
             "level": 1,
-            "max": 2,
-            "name": "Horn Maestro"
-        },
-        {
-            "level": 1,
             "max": 1,
             "name": "Master's Touch"
         },
@@ -175,7 +169,7 @@
             "name": "Shock Absorber"
         }
     ],
-    "updated": 1798142331,
+    "updated": 1798142367,
     "weapons": [
         {
             "decorations": [
@@ -183,7 +177,7 @@
                 "Attack Jewel II [2]",
                 "Critical Jewel [1]"
             ],
-            "name": "Perun Clairhorn",
+            "name": "Ajara-Jivaka",
             "slot": "Main weapon",
             "type": "Hunting Horn"
         },

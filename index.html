@@ -38,6 +38,11 @@
   .tag { padding: 2px 10px; border: 1px solid var(--jade); border-radius: 5px; color: var(--jade); font-size: 15px; font-weight: 600; }
   .tag b { color: var(--text); margin-left: 5px; }
   .tag.set { border-color: var(--line); color: var(--muted); font-weight: 400; }
+  .tag.element { border-color: var(--element); color: var(--ink); background: var(--element); }
+  .traits { display: grid; grid-template-columns: auto 1fr; gap: 8px 14px; margin: 10px 0 4px; }
+  .traits dt { color: var(--muted); font-size: 15px; padding-top: 3px; }
+  .traits dd { display: flex; flex-wrap: wrap; gap: 7px 8px; margin: 0; }
+  .tag.bonus { border-color: var(--ember); color: var(--ember); }
   .chips { display: flex; flex-wrap: wrap; gap: 10px 9px; margin: 11px 0 4px; }
   .chip {
     display: flex; align-items: center; gap: 8px; padding: 5px 12px; border-radius: 8px;
@@ -58,6 +63,8 @@
     h1 { font-size: 33px; }
     .item { grid-template-columns: 1fr; padding: 13px 14px; }
     .skills { grid-template-columns: 1fr; }
+    .traits { grid-template-columns: 1fr; gap: 4px; }
+    .traits dd { margin-bottom: 6px; }
   }
 </style>
 </head>
@@ -87,17 +94,55 @@
     }
     return ul;
   }
+  function skillTags(g) {
+    const tags = (g.skills || []).map(s => {
+      const tag = make("span", "tag", s.name);
+      tag.append(make("b", "", ` Lv ${s.level}`));
+      return tag;
+    });
+    return [...tags, ...(g.sets || []).map(name => make("span", "tag set", name))];
+  }
+  // Repeated bonuses share one tag with a count.
+  function bonusTags(names = []) {
+    return [...new Set(names)].map(name => {
+      const tag = make("span", "tag bonus", name), count = names.filter(n => n === name).length;
+      if (count > 1) tag.append(make("b", "", ` ×${count}`));
+      return tag;
+    });
+  }
+  const ELEMENT_COLORS = {
+    Fire: "#ff8d6b", Water: "#79b8ff", Ice: "#a9e6f5", Thunder: "#ffd95e", Dragon: "#c9a2ff",
+    Poison: "#d79af0", Paralysis: "#f0d774", Sleep: "#9fc3ee", Blast: "#ffae5c",
+  };
+  function elementTag(name) {
+    const tag = make("span", "tag element", name === "None" ? "No element" : name);
+    tag.style.setProperty("--element", ELEMENT_COLORS[name] || "#b9c4be");
+    return tag;
+  }
+  function weapon(g) {
+    const row = item({ ...g, skills: null, sets: null, decorations: null }, "weapon"), body = row.lastChild;
+    if (g.element) body.querySelector(".head").append(elementTag(g.element));
+    const list = make("dl", "traits");
+    for (const [label, tags] of [
+      ["Production bonuses", bonusTags(g.production)],
+      ["Reinforcement bonuses", bonusTags(g.reinforcement)],
+      ["Active skills", skillTags(g)],
+    ]) {
+      if (!tags.length) continue;
+      const cell = make("dd");
+      cell.append(...tags);
+      list.append(make("dt", "", label), cell);
+    }
+    if (list.children.length) body.append(list);
+    if (g.decorations?.length) body.append(chips(g.decorations));
+    return row;
+  }
   function item(g, extra = "") {
     const row = make("div", "item " + extra), body = make("div"), head = make("div", "head");
     row.append(make("div", "slot", g.slot), body);
     body.append(head);
     head.append(make("div", "name", g.name || "Nothing equipped"));
-    for (const s of g.skills || []) {
-      const tag = make("span", "tag", s.name);
-      tag.append(make("b", "", ` Lv ${s.level}`));
-      head.append(tag);
-    }
-    for (const name of g.sets || []) head.append(make("span", "tag set", name));
+    head.append(...skillTags(g));
     if (g.type) body.append(make("div", "detail", g.type));
     if (g.decorations?.length) body.append(chips(g.decorations));
     return row;
@@ -115,7 +160,7 @@
       box.append(panel);
     };
     box.replaceChildren();
-    section("Weapons", (g.weapons || []).map(w => item(w, "weapon")));
+    section("Weapons", (g.weapons || []).map(weapon));
     section("Armor", (g.armor || []).map(a => item(a)));
     if (g.charm) section("Charm", [item(g.charm)]);
     section("Mantle", [item({ slot: "Mantle", name: g.mantle })]);

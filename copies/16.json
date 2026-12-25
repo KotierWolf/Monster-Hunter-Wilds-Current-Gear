@@ -2,84 +2,77 @@
     "armor": [
         {
             "decorations": [
-                "Satiated Jewel [1]",
-                "Gobbler Jewel [1]"
+                "Counter Jewel [2]",
+                "Sane Jewel [1]",
+                "Sane Jewel [1]"
             ],
-            "name": "Gogmazios Helm α",
+            "name": "Sororal Earrings α",
             "sets": [
-                "Gogmapocalypse",
-                "Zoh Shia's Pulse"
+                "Gore Magala's Tyranny",
+                "Glory's Favor"
             ],
             "skills": [
                 {
-                    "level": 2,
-                    "name": "Peak Performance"
-                },
-                {
-                    "level": 2,
-                    "name": "Elemental Absorption"
+                    "level": 1,
+                    "name": "Burst"
                 }
             ],
             "slot": "Head"
         },
         {
             "decorations": [
-                "Satiated Jewel [1]",
-                "Gobbler Jewel [1]"
+                "Challenger Jewel [3]",
+                "Challenger Jewel [3]"
             ],
-            "name": "Gore Mail β",
+            "name": "Udra Miremail γ",
             "sets": [
-                "Gore Magala's Tyranny",
-                "Scale Layering"
+                "Nu Udra's Mutiny",
+                "Lord's Soul"
             ],
             "skills": [
                 {
                     "level": 2,
-                    "name": "Evade Window"
+                    "name": "Counterstrike"
                 }
             ],
             "slot": "Chest"
         },
         {
             "decorations": [
-                "Satiated Jewel [1]",
+                "Sane Jewel [1]",
                 "Gobbler Jewel [1]"
             ],
-            "name": "Gogmazios Vambraces α",
+            "name": "Arkvulcan Vambraces γ",
             "sets": [
-                "Gogmapocalypse",
-                "Fulgur Anjanath's Will"
+                "Arkveld's Hunger",
+                "Lord's Soul"
             ],
             "skills": [
                 {
                     "level": 2,
-                    "name": "Maximum Might"
+                    "name": "Flayer"
                 },
                 {
-                    "level": 1,
-                    "name": "Agitator"
+                    "level": 2,
+                    "name": "Weakness Exploit"
                 }
             ],
             "slot": "Arms"
         },
         {
             "decorations": [
-                "Sane Jewel [1]",
-                "Sane Jewel [1]"
+                "Mighty Jewel [2]",
+                "Mighty Jewel [2]"
             ],
-            "name": "Gogmazios Coil α",
+            "name": "Blango Coil β",
             "sets": [
-                "Gogmapocalypse",
-                "Ebony Odogaron's Power"
+                "Blangonga's Spirit",
+                "Alluring Pelt"
             ],
             "skills": [
                 {
                     "level": 2,
-                    "name": "Burst"
-                },
-                {
-                    "level": 1,
-                    "name": "Peak Performance"
+                    "name": "Agitator"
                 }
             ],
             "slot": "Waist"
@@ -87,17 +80,18 @@
         {
             "decorations": [
                 "Mighty Jewel [2]",
-                "Gobbler Jewel [1]"
+                "Gobbler Jewel [1]",
+                "Shockproof Jewel [1]"
             ],
-            "name": "Gogmazios Greaves α",
+            "name": "Duna Wildgreaves γ",
             "sets": [
-                "Gogmapocalypse",
-                "Doshaguma's Might"
+                "Uth Duna's Cover",
+                "Lord's Soul"
             ],
             "skills": [
                 {
-                    "level": 2,
-                    "name": "Peak Performance"
+                    "level": 3,
+                    "name": "Quick Sheathe"
                 },
                 {
                     "level": 1,
@@ -109,35 +103,21 @@
     ],
     "bonuses": [
         {
-            "effect": "Mutual Hostility II",
-            "kind": "Set bonus",
-            "name": "Gogmapocalypse"
-        },
-        {
             "effect": "Black Eclipse I",
             "kind": "Set bonus",
             "name": "Gore Magala's Tyranny"
+        },
+        {
+            "effect": "Guts (Tenacity)",
+            "kind": "Group skill",
+            "name": "Lord's Soul"
         }
     ],
     "charm": {
-        "decorations": [
-            "Critical Jewel [1]",
-            "Satiated Jewel [1]",
-            "Satiated Jewel [1]"
-        ],
-        "name": "Golden Age Charm",
-        "skills": [
-            {
-                "level": 3,
-                "name": "Razor Sharp"
-            },
-            {
-                "level": 3,
-                "name": "Item Prolonger"
-            }
-        ],
+        "name": "Exploiter Charm III",
         "slot": "Charm"
     },
+    "loadout": "LS_GoreGuts",
     "mantle": "Corrupted Mantle",
     "meal": {
         "attack": 5,
@@ -156,27 +136,27 @@
         {
             "level": 5,
             "max": 5,
-            "name": "Peak Performance"
+            "name": "Agitator"
         },
         {
-            "level": 4,
+            "level": 5,
             "max": 5,
             "name": "Critical Boost"
         },
         {
-            "level": 3,
+            "level": 5,
             "max": 5,
-            "name": "Critical Eye"
+            "name": "Weakness Exploit"
         },
         {
             "level": 3,
             "max": 3,
-            "name": "Free Meal"
+            "name": "Antivirus"
         },
         {
             "level": 3,
             "max": 3,
-            "name": "Item Prolonger"
+            "name": "Counterstrike"
         },
         {
             "level": 3,
@@ -186,69 +166,54 @@
         {
             "level": 3,
             "max": 3,
-            "name": "Offensive Guard"
+            "name": "Quick Sheathe"
         },
         {
-            "level": 3,
-            "max": 3,
-            "name": "Razor Sharp"
+            "level": 2,
+            "max": 5,
+            "name": "Flayer"
         },
         {
-            "level": 3,
+            "level": 2,
             "max": 3,
             "name": "Speed Eating"
         },
         {
-            "level": 2,
-            "max": 5,
-            "name": "Agitator"
-        },
-        {
-            "level": 2,
-            "max": 3,
-            "name": "Antivirus"
-        },
-        {
-            "level": 2,
+            "level": 1,
             "max": 5,
             "name": "Burst"
         },
         {
-            "level": 2,
-            "max": 3,
-            "name": "Elemental Absorption"
-        },
-        {
-            "level": 2,
-            "max": 5,
-            "name": "Evade Window"
+            "level": 1,
+            "max": 1,
+            "name": "Master's Touch"
         },
         {
             "level": 1,
-            "max": 3,
-            "name": "Water Attack"
+            "max": 1,
+            "name": "Shock Absorber"
         }
     ],
-    "updated": 1798162185,
+    "updated": 1798162432,
     "weapons": [
         {
             "decorations": [
+                "Mastery Jewel [3]",
                 "Critical Jewel III [3]",
-                "Expert Jewel III [3]",
-                "Guardian/Stream Jwl [3]"
+                "Critical Jewel III [3]"
             ],
-            "element": "Water",
-            "name": "Kyrie Verd",
+            "element": "Dragon",
+            "name": "Headsman's Hamus",
             "production": [
                 "Attack Infusion",
                 "Attack Infusion",
                 "Attack Infusion"
             ],
             "reinforcement": [
-                "Attack Boost EX",
-                "Attack Boost EX",
                 "Attack Boost III",
                 "Attack Boost III",
+                "Attack Boost EX",
+                "Attack Boost EX",
                 "Sharpness/Ammo Boost EX"
             ],
             "sets": [
@@ -256,16 +221,16 @@
                 "Gore Magala's Tyranny"
             ],
             "slot": "Main weapon",
-            "type": "Sword & Shield"
+            "type": "Long Sword"
         },
         {
             "decorations": [
+                "Mastery Jewel [3]",
                 "Critical Jewel III [3]",
-                "Expert Jewel III [3]",
-                "Guardian/Dragon Jwl [3]"
+                "Critical Jewel III [3]"
             ],
-            "element": "Dragon",
-            "name": "Kyrie Verd",
+            "element": "Paralysis",
+            "name": "Headsman's Hamus",
             "production": [
                 "Attack Infusion",
                 "Attack Infusion",
@@ -283,7 +248,7 @@
                 "Gore Magala's Tyranny"
             ],
             "slot": "Side weapon",
-            "type": "Sword & Shield"
+            "type": "Long Sword"
         }
     ]
 }

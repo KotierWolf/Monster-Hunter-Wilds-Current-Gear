@@ -80,7 +80,7 @@
             "decorations": [
                 "Chain Jewel [3]",
                 "Satiated Jewel [1]",
-                "Ranger Jewel [1]"
+                "Sane Jewel [1]"
             ],
             "name": "Gore Greaves β",
             "sets": [
@@ -136,7 +136,7 @@
         ],
         "slot": "Charm"
     },
-    "loadout": "4.1_Gogmazios",
+    "loadout": "4.1_Gogmazios2",
     "mantle": "Corrupted Mantle",
     "meal": {
         "attack": 5,
@@ -185,12 +185,12 @@
         {
             "level": 3,
             "max": 3,
-            "name": "Maximum Might"
+            "name": "Guard Up"
         },
         {
             "level": 3,
             "max": 3,
-            "name": "Mind's Eye"
+            "name": "Maximum Might"
         },
         {
             "level": 3,
@@ -200,17 +200,22 @@
         {
             "level": 2,
             "max": 3,
-            "name": "Bind Resistance"
+            "name": "Antivirus"
         },
         {
-            "level": 1,
+            "level": 2,
             "max": 3,
-            "name": "Antivirus"
+            "name": "Bind Resistance"
         },
         {
             "level": 1,
             "max": 5,
             "name": "Burst"
+        },
+        {
+            "level": 1,
+            "max": 3,
+            "name": "Dragon Attack"
         },
         {
             "level": 1,
@@ -225,23 +230,18 @@
         {
             "level": 1,
             "max": 1,
-            "name": "Outdoorsman"
-        },
-        {
-            "level": 1,
-            "max": 1,
             "name": "Shock Absorber"
         }
     ],
-    "updated": 1798168335,
+    "updated": 1798168532,
     "weapons": [
         {
             "decorations": [
-                "Expert Jewel III [3]",
                 "Critical Jewel III [3]",
-                "Mind's Eye Jwl III [3]"
+                "Expert Jewel III [3]",
+                "Shield/Dragon Jwl [3]"
             ],
-            "element": "Fire",
+            "element": "Dragon",
             "name": "Kyrie Verd",
             "production": [
                 "Attack Infusion",

@@ -131,7 +131,6 @@
         ],
         "slot": "Charm"
     },
-    "loadout": "4.1_ReyDau",
     "mantle": "Corrupted Mantle",
     "meal": {
         "attack": 5,
@@ -180,12 +179,12 @@
         {
             "level": 3,
             "max": 3,
-            "name": "Slugger"
+            "name": "Speed Eating"
         },
         {
             "level": 3,
             "max": 3,
-            "name": "Speed Eating"
+            "name": "Stamina Thief"
         },
         {
             "level": 2,
@@ -214,6 +213,11 @@
         },
         {
             "level": 1,
+            "max": 2,
+            "name": "Horn Maestro"
+        },
+        {
+            "level": 1,
             "max": 1,
             "name": "Master's Touch"
         },
@@ -228,7 +232,7 @@
             "name": "Shock Absorber"
         }
     ],
-    "updated": 1798160377,
+    "updated": 1798160389,
     "weapons": [
         {
             "decorations": [
@@ -236,22 +240,23 @@
                 "Attack Jewel II [2]",
                 "Critical Jewel [1]"
             ],
-            "element": "Ice",
+            "element": "Thunder",
             "melodies": [
                 "Self-Improvement",
-                "Health Recovery (S)",
-                "Recovery Speed (S)",
-                "Elem Attack Boost",
-                "Divine Protection",
-                "Thunder Res (L)",
+                "Attack Up (S)",
+                "Fire Res (L)",
                 "Sonic Waves",
                 "Offset Melody"
             ],
-            "name": "Precipice Kovira",
+            "name": "Perun Clairhorn",
             "skills": [
                 {
                     "level": 3,
-                    "name": "Slugger"
+                    "name": "Stamina Thief"
+                },
+                {
+                    "level": 1,
+                    "name": "Horn Maestro"
                 }
             ],
             "slot": "Main weapon",

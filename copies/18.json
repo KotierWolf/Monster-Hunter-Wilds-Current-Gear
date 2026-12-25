@@ -136,6 +136,7 @@
         ],
         "slot": "Charm"
     },
+    "loadout": "4.1_Zin Dahaad",
     "mantle": "Corrupted Mantle",
     "meal": {
         "attack": 5,
@@ -237,35 +238,8 @@
             "name": "Shock Absorber"
         }
     ],
-    "updated": 1798178992,
+    "updated": 1798179050,
     "weapons": [
-        {
-            "decorations": [
-                "Critical Jewel III [3]",
-                "Expert Jewel III [3]",
-                "Guardian/Blaze Jwl [3]"
-            ],
-            "element": "Fire",
-            "name": "Kyrie Verd",
-            "production": [
-                "Attack Infusion",
-                "Attack Infusion",
-                "Attack Infusion"
-            ],
-            "reinforcement": [
-                "Attack Boost III",
-                "Attack Boost III",
-                "Attack Boost EX",
-                "Attack Boost EX",
-                "Sharpness/Ammo Boost EX"
-            ],
-            "sets": [
-                "Lord's Soul",
-                "Gore Magala's Tyranny"
-            ],
-            "slot": "Main weapon",
-            "type": "Sword & Shield"
-        },
         {
             "decorations": [
                 "Attack Jewel III [3]",
@@ -291,8 +265,35 @@
                     "name": "Horn Maestro"
                 }
             ],
-            "slot": "Side weapon",
+            "slot": "Main weapon",
             "type": "Hunting Horn"
+        },
+        {
+            "decorations": [
+                "Critical Jewel III [3]",
+                "Expert Jewel III [3]",
+                "Guardian/Blaze Jwl [3]"
+            ],
+            "element": "Fire",
+            "name": "Kyrie Verd",
+            "production": [
+                "Attack Infusion",
+                "Attack Infusion",
+                "Attack Infusion"
+            ],
+            "reinforcement": [
+                "Attack Boost III",
+                "Attack Boost III",
+                "Attack Boost EX",
+                "Attack Boost EX",
+                "Sharpness/Ammo Boost EX"
+            ],
+            "sets": [
+                "Lord's Soul",
+                "Gore Magala's Tyranny"
+            ],
+            "slot": "Side weapon",
+            "type": "Sword & Shield"
         }
     ]
 }

@@ -137,19 +137,6 @@
         "slot": "Charm"
     },
     "mantle": "Corrupted Mantle",
-    "meal": {
-        "attack": 5,
-        "defense": 10,
-        "health": 50,
-        "skills": [
-            "Lucky Meal",
-            "Insurance Meal",
-            "Defender Meal (Hi)",
-            "Fisher Meal",
-            "Hardy Meal"
-        ],
-        "stamina": 150
-    },
     "skills": [
         {
             "level": 5,
@@ -237,7 +224,7 @@
             "name": "Shock Absorber"
         }
     ],
-    "updated": 1798182338,
+    "updated": 1798182420,
     "weapons": [
         {
             "decorations": [

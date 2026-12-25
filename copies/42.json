@@ -138,14 +138,15 @@
     },
     "mantle": "Corrupted Mantle",
     "meal": {
-        "attack": 2,
-        "defense": 0,
+        "attack": 5,
+        "defense": 10,
         "health": 50,
         "skills": [
+            "Lucky Meal",
+            "Insurance Meal",
             "Defender Meal (Hi)",
-            "Caprice Meal (Lo)",
-            "Medic Meal",
-            "Fisher Meal"
+            "Hardy Meal",
+            "Rider Meal"
         ],
         "stamina": 150
     },
@@ -236,7 +237,7 @@
             "name": "Shock Absorber"
         }
     ],
-    "updated": 1798183481,
+    "updated": 1798183606,
     "weapons": [
         {
             "decorations": [

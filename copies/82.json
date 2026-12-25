@@ -102,6 +102,11 @@
     ],
     "bonuses": [
         {
+            "effect": "Black Eclipse I",
+            "kind": "Set bonus",
+            "name": "Gore Magala's Tyranny"
+        },
+        {
             "effect": "Binding Counter I",
             "kind": "Set bonus",
             "name": "Jin Dahaad's Revolt"
@@ -154,17 +159,22 @@
         {
             "level": 5,
             "max": 5,
-            "name": "Attack Boost"
-        },
-        {
-            "level": 5,
-            "max": 5,
             "name": "Weakness Exploit"
         },
         {
             "level": 5,
             "max": 5,
             "name": "Wide-Range"
+        },
+        {
+            "level": 4,
+            "max": 5,
+            "name": "Critical Boost"
+        },
+        {
+            "level": 3,
+            "max": 5,
+            "name": "Critical Eye"
         },
         {
             "level": 3,
@@ -179,22 +189,17 @@
         {
             "level": 3,
             "max": 3,
-            "name": "Speed Eating"
+            "name": "Mind's Eye"
         },
         {
             "level": 3,
             "max": 3,
-            "name": "Stamina Thief"
+            "name": "Speed Eating"
         },
         {
             "level": 2,
             "max": 3,
             "name": "Bind Resistance"
-        },
-        {
-            "level": 2,
-            "max": 5,
-            "name": "Critical Boost"
         },
         {
             "level": 1,
@@ -213,11 +218,6 @@
         },
         {
             "level": 1,
-            "max": 2,
-            "name": "Horn Maestro"
-        },
-        {
-            "level": 1,
             "max": 1,
             "name": "Master's Touch"
         },
@@ -232,8 +232,35 @@
             "name": "Shock Absorber"
         }
     ],
-    "updated": 1798160590,
+    "updated": 1798160618,
     "weapons": [
+        {
+            "decorations": [
+                "Critical Jewel III [3]",
+                "Expert Jewel III [3]",
+                "Mind's Eye Jwl III [3]"
+            ],
+            "element": "Ice",
+            "name": "Kyrie Verd",
+            "production": [
+                "Attack Infusion",
+                "Attack Infusion",
+                "Attack Infusion"
+            ],
+            "reinforcement": [
+                "Attack Boost EX",
+                "Attack Boost EX",
+                "Attack Boost III",
+                "Attack Boost III",
+                "Sharpness/Ammo Boost EX"
+            ],
+            "sets": [
+                "Lord's Soul",
+                "Gore Magala's Tyranny"
+            ],
+            "slot": "Main weapon",
+            "type": "Sword & Shield"
+        },
         {
             "decorations": [
                 "Attack Jewel III [3]",
@@ -259,35 +286,8 @@
                     "name": "Horn Maestro"
                 }
             ],
-            "slot": "Main weapon",
-            "type": "Hunting Horn"
-        },
-        {
-            "decorations": [
-                "Critical Jewel III [3]",
-                "Expert Jewel III [3]",
-                "Mind's Eye Jwl III [3]"
-            ],
-            "element": "Ice",
-            "name": "Kyrie Verd",
-            "production": [
-                "Attack Infusion",
-                "Attack Infusion",
-                "Attack Infusion"
-            ],
-            "reinforcement": [
-                "Attack Boost EX",
-                "Attack Boost EX",
-                "Attack Boost III",
-                "Attack Boost III",
-                "Sharpness/Ammo Boost EX"
-            ],
-            "sets": [
-                "Lord's Soul",
-                "Gore Magala's Tyranny"
-            ],
             "slot": "Side weapon",
-            "type": "Sword & Shield"
+            "type": "Hunting Horn"
         }
     ]
 }

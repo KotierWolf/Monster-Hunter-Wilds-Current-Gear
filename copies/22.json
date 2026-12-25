@@ -2,34 +2,90 @@
     "armor": [
         {
             "decorations": [
-                "Satiated Jewel [1]",
-                "Gobbler Jewel [1]"
+                "Flayer Jewel [3]",
+                "Sane Jewel [1]",
+                "Sane Jewel [1]"
             ],
-            "name": "Gogmazios Helm α",
+            "name": "Sororal Earrings α",
             "sets": [
-                "Gogmapocalypse",
-                "Zoh Shia's Pulse"
+                "Gore Magala's Tyranny",
+                "Glory's Favor"
             ],
             "skills": [
                 {
-                    "level": 2,
-                    "name": "Peak Performance"
-                },
-                {
-                    "level": 2,
-                    "name": "Elemental Absorption"
+                    "level": 1,
+                    "name": "Burst"
                 }
             ],
             "slot": "Head"
         },
         {
             "decorations": [
-                "Satiated Jewel [1]",
+                "Mighty Jewel [2]",
+                "Mighty Jewel [2]"
+            ],
+            "name": "Dahaad Shardmail γ",
+            "sets": [
+                "Jin Dahaad's Revolt",
+                "Lord's Soul"
+            ],
+            "skills": [
+                {
+                    "level": 2,
+                    "name": "Agitator"
+                }
+            ],
+            "slot": "Chest"
+        },
+        {
+            "decorations": [
+                "Tenderizer Jewel [3]",
+                "Mighty Jewel [2]",
                 "Gobbler Jewel [1]"
             ],
-            "name": "Gore Mail β",
+            "name": "G. Rathalos Vambraces β",
             "sets": [
-                "Gore Magala's Tyranny",
+                "Rathalos's Flare",
+                "Guardian's Protection"
+            ],
+            "skills": [
+                {
+                    "level": 1,
+                    "name": "Weakness Exploit"
+                }
+            ],
+            "slot": "Arms"
+        },
+        {
+            "decorations": [
+                "Gobbler Jewel [1]"
+            ],
+            "name": "Dahaad Shardcoil γ",
+            "sets": [
+                "Jin Dahaad's Revolt",
+                "Lord's Soul"
+            ],
+            "skills": [
+                {
+                    "level": 3,
+                    "name": "Agitator"
+                },
+                {
+                    "level": 2,
+                    "name": "Bind Resistance"
+                }
+            ],
+            "slot": "Waist"
+        },
+        {
+            "decorations": [
+                "Tenderizer Jewel [3]",
+                "Tenderizer Jewel [3]",
+                "Gobbler Jewel [1]"
+            ],
+            "name": "Rathalos Greaves β",
+            "sets": [
+                "Rathalos's Flare",
                 "Scale Layering"
             ],
             "skills": [
@@ -38,106 +94,51 @@
                     "name": "Evade Window"
                 }
             ],
-            "slot": "Chest"
-        },
-        {
-            "decorations": [
-                "Satiated Jewel [1]",
-                "Gobbler Jewel [1]"
-            ],
-            "name": "Gogmazios Vambraces α",
-            "sets": [
-                "Gogmapocalypse",
-                "Fulgur Anjanath's Will"
-            ],
-            "skills": [
-                {
-                    "level": 2,
-                    "name": "Maximum Might"
-                },
-                {
-                    "level": 1,
-                    "name": "Agitator"
-                }
-            ],
-            "slot": "Arms"
-        },
-        {
-            "decorations": [
-                "Sane Jewel [1]",
-                "Sane Jewel [1]"
-            ],
-            "name": "Gogmazios Coil α",
-            "sets": [
-                "Gogmapocalypse",
-                "Ebony Odogaron's Power"
-            ],
-            "skills": [
-                {
-                    "level": 2,
-                    "name": "Burst"
-                },
-                {
-                    "level": 1,
-                    "name": "Peak Performance"
-                }
-            ],
-            "slot": "Waist"
-        },
-        {
-            "decorations": [
-                "Mighty Jewel [2]",
-                "Gobbler Jewel [1]"
-            ],
-            "name": "Gogmazios Greaves α",
-            "sets": [
-                "Gogmapocalypse",
-                "Doshaguma's Might"
-            ],
-            "skills": [
-                {
-                    "level": 2,
-                    "name": "Peak Performance"
-                },
-                {
-                    "level": 1,
-                    "name": "Agitator"
-                }
-            ],
             "slot": "Legs"
         }
     ],
     "bonuses": [
         {
-            "effect": "Mutual Hostility II",
-            "kind": "Set bonus",
-            "name": "Gogmapocalypse"
-        },
-        {
             "effect": "Black Eclipse I",
             "kind": "Set bonus",
             "name": "Gore Magala's Tyranny"
+        },
+        {
+            "effect": "Binding Counter I",
+            "kind": "Set bonus",
+            "name": "Jin Dahaad's Revolt"
+        },
+        {
+            "effect": "Guts (Tenacity)",
+            "kind": "Group skill",
+            "name": "Lord's Soul"
+        },
+        {
+            "effect": "Scorcher I",
+            "kind": "Set bonus",
+            "name": "Rathalos's Flare"
         }
     ],
     "charm": {
         "decorations": [
             "Critical Jewel [1]",
             "Satiated Jewel [1]",
-            "Satiated Jewel [1]"
+            "Shockproof Jewel [1]"
         ],
         "name": "Golden Age Charm",
         "skills": [
             {
-                "level": 3,
-                "name": "Razor Sharp"
+                "level": 1,
+                "name": "Master's Touch"
             },
             {
-                "level": 3,
-                "name": "Item Prolonger"
+                "level": 1,
+                "name": "Weakness Exploit"
             }
         ],
         "slot": "Charm"
     },
+    "loadout": "_Omega2",
     "mantle": "Corrupted Mantle",
     "meal": {
         "attack": 5,
@@ -156,7 +157,12 @@
         {
             "level": 5,
             "max": 5,
-            "name": "Peak Performance"
+            "name": "Agitator"
+        },
+        {
+            "level": 5,
+            "max": 5,
+            "name": "Weakness Exploit"
         },
         {
             "level": 4,
@@ -165,18 +171,8 @@
         },
         {
             "level": 3,
-            "max": 5,
-            "name": "Critical Eye"
-        },
-        {
-            "level": 3,
             "max": 3,
-            "name": "Free Meal"
-        },
-        {
-            "level": 3,
-            "max": 3,
-            "name": "Item Prolonger"
+            "name": "Guard Up"
         },
         {
             "level": 3,
@@ -186,12 +182,7 @@
         {
             "level": 3,
             "max": 3,
-            "name": "Offensive Guard"
-        },
-        {
-            "level": 3,
-            "max": 3,
-            "name": "Razor Sharp"
+            "name": "Mind's Eye"
         },
         {
             "level": 3,
@@ -200,23 +191,13 @@
         },
         {
             "level": 2,
-            "max": 5,
-            "name": "Agitator"
-        },
-        {
-            "level": 2,
             "max": 3,
             "name": "Antivirus"
         },
         {
             "level": 2,
-            "max": 5,
-            "name": "Burst"
-        },
-        {
-            "level": 2,
             "max": 3,
-            "name": "Elemental Absorption"
+            "name": "Bind Resistance"
         },
         {
             "level": 2,
@@ -225,19 +206,44 @@
         },
         {
             "level": 1,
+            "max": 5,
+            "name": "Burst"
+        },
+        {
+            "level": 1,
+            "max": 5,
+            "name": "Flayer"
+        },
+        {
+            "level": 1,
             "max": 3,
-            "name": "Water Attack"
+            "name": "Free Meal"
+        },
+        {
+            "level": 1,
+            "max": 1,
+            "name": "Master's Touch"
+        },
+        {
+            "level": 1,
+            "max": 1,
+            "name": "Shock Absorber"
+        },
+        {
+            "level": 1,
+            "max": 3,
+            "name": "Thunder Attack"
         }
     ],
-    "updated": 1798163453,
+    "updated": 1798164088,
     "weapons": [
         {
             "decorations": [
                 "Critical Jewel III [3]",
-                "Expert Jewel III [3]",
-                "Guardian/Stream Jwl [3]"
+                "Shield/Bolt Jewel [3]",
+                "Mind's Eye Jwl III [3]"
             ],
-            "element": "Water",
+            "element": "Thunder",
             "name": "Kyrie Verd",
             "production": [
                 "Attack Infusion",
@@ -262,9 +268,9 @@
             "decorations": [
                 "Critical Jewel III [3]",
                 "Expert Jewel III [3]",
-                "Guardian/Dragon Jwl [3]"
+                "Paralyzer Jwl III [3]"
             ],
-            "element": "Dragon",
+            "element": "Paralysis",
             "name": "Kyrie Verd",
             "production": [
                 "Attack Infusion",

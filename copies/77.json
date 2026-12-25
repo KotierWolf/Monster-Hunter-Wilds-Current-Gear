@@ -109,19 +109,14 @@
     ],
     "bonuses": [
         {
+            "effect": "Mutual Hostility II",
+            "kind": "Set bonus",
+            "name": "Gogmapocalypse"
+        },
+        {
             "effect": "Black Eclipse I",
             "kind": "Set bonus",
             "name": "Gore Magala's Tyranny"
-        },
-        {
-            "effect": "Binding Counter I",
-            "kind": "Set bonus",
-            "name": "Jin Dahaad's Revolt"
-        },
-        {
-            "effect": "Guts (Tenacity)",
-            "kind": "Group skill",
-            "name": "Lord's Soul"
         }
     ],
     "charm": {
@@ -161,17 +156,7 @@
         {
             "level": 5,
             "max": 5,
-            "name": "Agitator"
-        },
-        {
-            "level": 5,
-            "max": 5,
-            "name": "Weakness Exploit"
-        },
-        {
-            "level": 5,
-            "max": 5,
-            "name": "Wide-Range"
+            "name": "Peak Performance"
         },
         {
             "level": 4,
@@ -191,12 +176,22 @@
         {
             "level": 3,
             "max": 3,
+            "name": "Item Prolonger"
+        },
+        {
+            "level": 3,
+            "max": 3,
             "name": "Maximum Might"
         },
         {
             "level": 3,
             "max": 3,
-            "name": "Mind's Eye"
+            "name": "Offensive Guard"
+        },
+        {
+            "level": 3,
+            "max": 3,
+            "name": "Razor Sharp"
         },
         {
             "level": 3,
@@ -205,41 +200,36 @@
         },
         {
             "level": 2,
-            "max": 3,
-            "name": "Bind Resistance"
+            "max": 5,
+            "name": "Agitator"
         },
         {
-            "level": 1,
+            "level": 2,
             "max": 3,
             "name": "Antivirus"
         },
         {
-            "level": 1,
+            "level": 2,
             "max": 5,
             "name": "Burst"
         },
         {
+            "level": 2,
+            "max": 3,
+            "name": "Elemental Absorption"
+        },
+        {
+            "level": 2,
+            "max": 5,
+            "name": "Evade Window"
+        },
+        {
             "level": 1,
             "max": 3,
-            "name": "Flinch Free"
-        },
-        {
-            "level": 1,
-            "max": 1,
-            "name": "Master's Touch"
-        },
-        {
-            "level": 1,
-            "max": 3,
-            "name": "Recovery Up"
-        },
-        {
-            "level": 1,
-            "max": 1,
-            "name": "Shock Absorber"
+            "name": "Water Attack"
         }
     ],
-    "updated": 1798160297,
+    "updated": 1798160299,
     "weapons": [
         {
             "decorations": [

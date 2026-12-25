@@ -131,7 +131,7 @@
         ],
         "slot": "Charm"
     },
-    "loadout": "4.1_Zin Dahaad",
+    "loadout": "4.1_NuUdra",
     "mantle": "Corrupted Mantle",
     "meal": {
         "attack": 2,
@@ -232,7 +232,7 @@
             "name": "Shock Absorber"
         }
     ],
-    "updated": 1798183023,
+    "updated": 1798183106,
     "weapons": [
         {
             "decorations": [
@@ -266,9 +266,9 @@
             "decorations": [
                 "Critical Jewel III [3]",
                 "Expert Jewel III [3]",
-                "Guardian/Blaze Jwl [3]"
+                "Guardian/Stream Jwl [3]"
             ],
-            "element": "Fire",
+            "element": "Water",
             "name": "Kyrie Verd",
             "production": [
                 "Attack Infusion",
@@ -276,10 +276,10 @@
                 "Attack Infusion"
             ],
             "reinforcement": [
-                "Attack Boost III",
-                "Attack Boost III",
                 "Attack Boost EX",
                 "Attack Boost EX",
+                "Attack Boost III",
+                "Attack Boost III",
                 "Sharpness/Ammo Boost EX"
             ],
             "sets": [

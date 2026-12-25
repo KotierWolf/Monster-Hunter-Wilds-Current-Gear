@@ -3,7 +3,7 @@
         {
             "decorations": [
                 "Mighty Jewel [2]",
-                "Satiated Jewel [1]"
+                "Gobbler Jewel [1]"
             ],
             "name": "Arkvulcan Helm γ",
             "sets": [
@@ -79,8 +79,8 @@
         {
             "decorations": [
                 "Chain Jewel [3]",
-                "Gobbler Jewel [1]",
-                "Medicine Jewel [1]"
+                "Satiated Jewel [1]",
+                "Ranger Jewel [1]"
             ],
             "name": "Gore Greaves β",
             "sets": [
@@ -136,6 +136,7 @@
         ],
         "slot": "Charm"
     },
+    "loadout": "4.1_Gogmazios",
     "mantle": "Corrupted Mantle",
     "meal": {
         "attack": 5,
@@ -189,7 +190,7 @@
         {
             "level": 3,
             "max": 3,
-            "name": "Offensive Guard"
+            "name": "Mind's Eye"
         },
         {
             "level": 3,
@@ -214,11 +215,6 @@
         {
             "level": 1,
             "max": 3,
-            "name": "Dragon Attack"
-        },
-        {
-            "level": 1,
-            "max": 3,
             "name": "Flinch Free"
         },
         {
@@ -228,8 +224,8 @@
         },
         {
             "level": 1,
-            "max": 3,
-            "name": "Recovery Up"
+            "max": 1,
+            "name": "Outdoorsman"
         },
         {
             "level": 1,
@@ -237,15 +233,15 @@
             "name": "Shock Absorber"
         }
     ],
-    "updated": 1798165981,
+    "updated": 1798167744,
     "weapons": [
         {
             "decorations": [
-                "Critical Jewel III [3]",
                 "Expert Jewel III [3]",
-                "Guardian/Dragon Jwl [3]"
+                "Critical Jewel III [3]",
+                "Mind's Eye Jwl III [3]"
             ],
-            "element": "Dragon",
+            "element": "Fire",
             "name": "Kyrie Verd",
             "production": [
                 "Attack Infusion",

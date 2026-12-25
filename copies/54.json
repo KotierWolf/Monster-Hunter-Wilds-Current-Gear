@@ -146,8 +146,8 @@
             "Lucky Meal",
             "Insurance Meal",
             "Defender Meal (Hi)",
-            "Fisher Meal",
-            "Top Cat Meal"
+            "Top Cat Meal",
+            "Bulldozer Meal"
         ],
         "stamina": 150
     },
@@ -233,7 +233,7 @@
             "name": "Shock Absorber"
         }
     ],
-    "updated": 1798167744,
+    "updated": 1798167946,
     "weapons": [
         {
             "decorations": [

@@ -148,8 +148,8 @@
             "Lucky Meal",
             "Insurance Meal",
             "Defender Meal (Hi)",
-            "Bulldozer Meal",
-            "Break-time Meal"
+            "Trainer Meal",
+            "Hardy Meal"
         ],
         "stamina": 150
     },
@@ -235,7 +235,7 @@
             "name": "Thunder Attack"
         }
     ],
-    "updated": 1798164088,
+    "updated": 1798164135,
     "weapons": [
         {
             "decorations": [

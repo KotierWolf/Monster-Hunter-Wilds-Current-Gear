@@ -148,8 +148,8 @@
             "Lucky Meal",
             "Insurance Meal",
             "Defender Meal (Hi)",
-            "Trainer Meal",
-            "Hardy Meal"
+            "Fisher Meal",
+            "Top Cat Meal"
         ],
         "stamina": 150
     },
@@ -235,7 +235,7 @@
             "name": "Thunder Attack"
         }
     ],
-    "updated": 1798164135,
+    "updated": 1798164240,
     "weapons": [
         {
             "decorations": [

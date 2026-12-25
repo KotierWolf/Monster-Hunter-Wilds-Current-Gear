@@ -189,7 +189,7 @@
         {
             "level": 3,
             "max": 3,
-            "name": "Mind's Eye"
+            "name": "Offensive Guard"
         },
         {
             "level": 3,
@@ -214,6 +214,11 @@
         {
             "level": 1,
             "max": 3,
+            "name": "Dragon Attack"
+        },
+        {
+            "level": 1,
+            "max": 3,
             "name": "Flinch Free"
         },
         {
@@ -232,15 +237,15 @@
             "name": "Shock Absorber"
         }
     ],
-    "updated": 1798181122,
+    "updated": 1798181494,
     "weapons": [
         {
             "decorations": [
                 "Critical Jewel III [3]",
                 "Expert Jewel III [3]",
-                "Mind's Eye Jwl III [3]"
+                "Guardian/Dragon Jwl [3]"
             ],
-            "element": "Fire",
+            "element": "Dragon",
             "name": "Kyrie Verd",
             "production": [
                 "Attack Infusion",
@@ -265,9 +270,9 @@
             "decorations": [
                 "Critical Jewel III [3]",
                 "Expert Jewel III [3]",
-                "Guardian/Dragon Jwl [3]"
+                "Mind's Eye Jwl III [3]"
             ],
-            "element": "Dragon",
+            "element": "Fire",
             "name": "Kyrie Verd",
             "production": [
                 "Attack Infusion",

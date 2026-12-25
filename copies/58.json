@@ -2,52 +2,56 @@
     "armor": [
         {
             "decorations": [
-                "Mighty Jewel [2]",
-                "Satiated Jewel [1]"
+                "Counter Jewel [2]",
+                "Sane Jewel [1]",
+                "Sane Jewel [1]"
             ],
-            "name": "Arkvulcan Helm γ",
+            "name": "Sororal Earrings α",
             "sets": [
-                "Arkveld's Hunger",
-                "Lord's Soul"
+                "Gore Magala's Tyranny",
+                "Glory's Favor"
             ],
             "skills": [
                 {
-                    "level": 3,
-                    "name": "Weakness Exploit"
+                    "level": 1,
+                    "name": "Burst"
                 }
             ],
             "slot": "Head"
         },
         {
             "decorations": [
-                "Mighty Jewel [2]",
-                "Mighty Jewel [2]"
+                "Challenger Jewel [3]",
+                "Challenger Jewel [3]"
             ],
-            "name": "Dahaad Shardmail γ",
+            "name": "Udra Miremail γ",
             "sets": [
-                "Jin Dahaad's Revolt",
+                "Nu Udra's Mutiny",
                 "Lord's Soul"
             ],
             "skills": [
                 {
                     "level": 2,
-                    "name": "Agitator"
+                    "name": "Counterstrike"
                 }
             ],
             "slot": "Chest"
         },
         {
             "decorations": [
-                "Satiated Jewel [1]",
-                "Satiated Jewel [1]",
+                "Sane Jewel [1]",
                 "Gobbler Jewel [1]"
             ],
-            "name": "G. Arkveld Vambraces β",
+            "name": "Arkvulcan Vambraces γ",
             "sets": [
-                "Guardian Arkveld's Vitality",
-                "Guardian's Protection"
+                "Arkveld's Hunger",
+                "Lord's Soul"
             ],
             "skills": [
+                {
+                    "level": 2,
+                    "name": "Flayer"
+                },
                 {
                     "level": 2,
                     "name": "Weakness Exploit"
@@ -57,44 +61,41 @@
         },
         {
             "decorations": [
-                "Gobbler Jewel [1]"
+                "Mighty Jewel [2]",
+                "Mighty Jewel [2]"
             ],
-            "name": "Dahaad Shardcoil γ",
+            "name": "Blango Coil β",
             "sets": [
-                "Jin Dahaad's Revolt",
-                "Lord's Soul"
+                "Blangonga's Spirit",
+                "Alluring Pelt"
             ],
             "skills": [
                 {
-                    "level": 3,
-                    "name": "Agitator"
-                },
-                {
                     "level": 2,
-                    "name": "Bind Resistance"
+                    "name": "Agitator"
                 }
             ],
             "slot": "Waist"
         },
         {
             "decorations": [
-                "Chain Jewel [3]",
+                "Mighty Jewel [2]",
                 "Gobbler Jewel [1]",
-                "Medicine Jewel [1]"
+                "Shockproof Jewel [1]"
             ],
-            "name": "Gore Greaves β",
+            "name": "Duna Wildgreaves γ",
             "sets": [
-                "Gore Magala's Tyranny",
-                "Scale Layering"
+                "Uth Duna's Cover",
+                "Lord's Soul"
             ],
             "skills": [
                 {
-                    "level": 1,
-                    "name": "Antivirus"
+                    "level": 3,
+                    "name": "Quick Sheathe"
                 },
                 {
                     "level": 1,
-                    "name": "Flinch Free"
+                    "name": "Agitator"
                 }
             ],
             "slot": "Legs"
@@ -102,9 +103,9 @@
     ],
     "bonuses": [
         {
-            "effect": "Binding Counter I",
+            "effect": "Black Eclipse I",
             "kind": "Set bonus",
-            "name": "Jin Dahaad's Revolt"
+            "name": "Gore Magala's Tyranny"
         },
         {
             "effect": "Guts (Tenacity)",
@@ -113,25 +114,10 @@
         }
     ],
     "charm": {
-        "decorations": [
-            "Critical Jewel [1]",
-            "Shockproof Jewel [1]",
-            "Friendship Jewel [1]"
-        ],
-        "name": "Golden Age Charm",
-        "skills": [
-            {
-                "level": 1,
-                "name": "Master's Touch"
-            },
-            {
-                "level": 4,
-                "name": "Wide-Range"
-            }
-        ],
+        "name": "Exploiter Charm III",
         "slot": "Charm"
     },
-    "loadout": "4.1_Arkveld",
+    "loadout": "LS_GoreGuts",
     "mantle": "Corrupted Mantle",
     "meal": {
         "attack": 5,
@@ -155,7 +141,7 @@
         {
             "level": 5,
             "max": 5,
-            "name": "Attack Boost"
+            "name": "Critical Boost"
         },
         {
             "level": 5,
@@ -163,14 +149,14 @@
             "name": "Weakness Exploit"
         },
         {
-            "level": 5,
-            "max": 5,
-            "name": "Wide-Range"
+            "level": 3,
+            "max": 3,
+            "name": "Antivirus"
         },
         {
             "level": 3,
             "max": 3,
-            "name": "Free Meal"
+            "name": "Counterstrike"
         },
         {
             "level": 3,
@@ -180,27 +166,17 @@
         {
             "level": 3,
             "max": 3,
-            "name": "Speed Eating"
-        },
-        {
-            "level": 3,
-            "max": 3,
-            "name": "Stamina Thief"
-        },
-        {
-            "level": 2,
-            "max": 3,
-            "name": "Bind Resistance"
+            "name": "Quick Sheathe"
         },
         {
             "level": 2,
             "max": 5,
-            "name": "Critical Boost"
+            "name": "Flayer"
         },
         {
-            "level": 1,
+            "level": 2,
             "max": 3,
-            "name": "Antivirus"
+            "name": "Speed Eating"
         },
         {
             "level": 1,
@@ -209,23 +185,8 @@
         },
         {
             "level": 1,
-            "max": 3,
-            "name": "Flinch Free"
-        },
-        {
-            "level": 1,
-            "max": 2,
-            "name": "Horn Maestro"
-        },
-        {
-            "level": 1,
             "max": 1,
             "name": "Master's Touch"
-        },
-        {
-            "level": 1,
-            "max": 3,
-            "name": "Recovery Up"
         },
         {
             "level": 1,
@@ -233,44 +194,43 @@
             "name": "Shock Absorber"
         }
     ],
-    "updated": 1798170725,
+    "updated": 1798175893,
     "weapons": [
         {
             "decorations": [
-                "Attack Jewel III [3]",
-                "Attack Jewel II [2]",
-                "Critical Jewel [1]"
+                "Mastery Jewel [3]",
+                "Critical Jewel III [3]",
+                "Critical Jewel III [3]"
             ],
-            "element": "Thunder",
-            "melodies": [
-                "Self-Improvement",
-                "Attack Up (S)",
-                "Fire Res (L)",
-                "Sonic Waves",
-                "Offset Melody"
+            "element": "Dragon",
+            "name": "Headsman's Hamus",
+            "production": [
+                "Attack Infusion",
+                "Attack Infusion",
+                "Attack Infusion"
             ],
-            "name": "Perun Clairhorn",
-            "skills": [
-                {
-                    "level": 3,
-                    "name": "Stamina Thief"
-                },
-                {
-                    "level": 1,
-                    "name": "Horn Maestro"
-                }
+            "reinforcement": [
+                "Attack Boost III",
+                "Attack Boost III",
+                "Attack Boost EX",
+                "Attack Boost EX",
+                "Sharpness/Ammo Boost EX"
+            ],
+            "sets": [
+                "Lord's Soul",
+                "Gore Magala's Tyranny"
             ],
             "slot": "Main weapon",
-            "type": "Hunting Horn"
+            "type": "Long Sword"
         },
         {
             "decorations": [
+                "Mastery Jewel [3]",
                 "Critical Jewel III [3]",
-                "Expert Jewel III [3]",
-                "Guardian/Dragon Jwl [3]"
+                "Critical Jewel III [3]"
             ],
-            "element": "Dragon",
-            "name": "Kyrie Verd",
+            "element": "Paralysis",
+            "name": "Headsman's Hamus",
             "production": [
                 "Attack Infusion",
                 "Attack Infusion",
@@ -288,7 +248,7 @@
                 "Gore Magala's Tyranny"
             ],
             "slot": "Side weapon",
-            "type": "Sword & Shield"
+            "type": "Long Sword"
         }
     ]
 }
